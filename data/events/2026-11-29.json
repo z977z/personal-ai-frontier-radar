@@ -1,0 +1,137 @@
+[
+  {
+    "id": "8031d31e77e15ebf",
+    "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+    "summary": "This work presents a novel application of Earth Observation (EO) embeddings for Maritime Domain Awareness (MDA) from the perspective of the geospatial foundation model TerraMind. By operating directly on compressed latent-space representations rather than on the original Sentinel-1 imagery, this approach directly addresses the data gravity bottleneck that increasingly constrains operational EO processing, in line with the objectives of the Embed2Scale project. In particular, linear and non-linear probing of compressed embeddings, latent space representations of synthetic aperture radar (SAR) imagery, is used to detect, localise, and characterise vessels from Sentinel-1 GRD images. Vessel detection achieves a ROC-AUC of 0.95, while vessel localisation has a median error of around 300 m for vessels longer than 100 m, and vessel AIS type-code classification achieves 62% accuracy for the majority classes. The latter, however, is highly correlated with vessel length. These results reveal both the potential and current limitations of Geospatial Foundation Models (GeoFMs) when applied to fine-grained MDA understanding in real-world scenarios. Additionally, a new maritime remote sensing dataset is released, pairing about 2,000 Sentinel-1 images with temporally aligned AIS signals from commercial vessels. Through manual inspection, each candidate sample was verified for bounding-box quality and for consistency between the AIS-reported vessel length and the observed vessel extent, cross-checking vessel identity and location against publicly available vessel records and, where available, photographs. The dataset was made ready for use with the NeuCo-Bench neural compression benchmark framework, publicly available on HuggingFace through https://huggingface.co/datasets/embed2scale/S",
+    "published_at": "2026-11-25T18:51:36Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.34899v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.8,
+    "ai_score": 7,
+    "facts": "该工作基于TerraMind地理空间基础模型，直接在Sentinel-1 SAR影像的压缩潜空间表示上做线性与非线性探针，用于船舶检测、定位与AIS类型分类。检测ROC-AUC为0.95；长度超100米船舶定位中位误差约300米；多数类AIS类型分类准确率62%，且与船长高度相关。同时发布约2000张Sentinel-1影像与时间对齐AIS信号配对的新数据集，已适配NeuCo-Bench并在HuggingFace公开。",
+    "analysis": "核心思路是用潜空间嵌入替代原始影像处理，以缓解运营级对地观测的数据引力瓶颈，属于Embed2Scale项目目标。结果说明GeoFM在粗粒度检测上已可用，但细粒度语义理解（船型分类）仍受限，且分类性能与船长强相关，提示模型可能依赖尺寸等浅层特征。",
+    "technical_value": "验证了基础模型嵌入在SAR海事感知中的可迁移性，提供可复用的探针评测范式与公开数据集，对压缩域下游任务研究有参考价值。",
+    "impact": "对海事监控、非法捕捞与船舶身份核验等运营场景有直接意义，同时为GeoFM能力边界提供实证，推动压缩表示与原始数据处理的路线选择讨论。",
+    "keywords": [
+      "地理空间基础模型",
+      "SAR",
+      "潜空间表示",
+      "海事态势感知",
+      "数据引力",
+      "NeuCo-Bench"
+    ]
+  },
+  {
+    "id": "17d68e634b453536",
+    "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+    "summary": "Agent patches are larger than developers', which is widely read as over-editing. But patch size does not say whether the extra edits are needed, what they are, or where they come from. We introduce Delta Residue Attribution (DRA), which replays agent trajectories, traces every block (unit) of the final patch to the step that wrote it, reverts each unit, and reruns the task tests to decide whether the unit is needed. We apply DRA to 7,660 resolved GitHub Copilot CLI trajectories from 18 frontier models on SWE-bench Verified (6,728) and DeepSWE (932), and grade developer patches using the same method. Agent patches do change more lines than developers'; on SWE-bench Verified the majority of extra edits add tests (61%) and documentation (13%) while on DeepSWE, most extra edits are code (58%). On both benchmarks, agents' code is on average at least as necessary as developers' (mean $NP_{code}$ 0.887 vs. 0.864 on SWE-bench Verified, where 11 of 18 models leave less unneeded code than developers, and 0.797 vs. 0.785 on DeepSWE). On average, 11% of an agent patch's code units on SWE-bench Verified are still unneeded, and 89% of those change behavior. Debug steps write almost none of the unneeded code. Code necessity differs substantially by model; it is unrelated to resolve rate on SWE-bench Verified and negatively correlated with it on DeepSWE (Spearman -0.59, p = 0.01). On SWE-bench Verified, pruning with DRA using only the tests the agent can see (its own tests and the repository's) removes the majority of unneeded code but also some needed code (67% recall, 46% precision), and 89% of pruned patches still resolve the task; asking the agent to audit its own diff is more precise but less effective (36% recall, 66% precision). We recommend that benchmarks report code necessity",
+    "published_at": "2026-11-25T18:37:06Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.34875v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 7,
+    "facts": "提出Delta Residue Attribution（DRA），回放智能体轨迹，将最终补丁每个单元追溯到写入步骤，逐一回滚并重跑任务测试以判定必要性。应用于18个前沿模型在SWE-bench Verified（6728条）与DeepSWE（932条）上的7660条已解决GitHub Copilot CLI轨迹，并用同法评估开发者补丁。智能体补丁改动行数多于开发者；SWE-bench Verified上额外编辑61%为测试、13%为文档，DeepSWE上58%为代码。两基准上智能体代码平均必要性不低于开发者（0.887对0.864；0.797对0.785），18个模型中11个未必要代码少于开发者。平均11%代码单元不必要，其中89%改变行为。调试步骤几乎不产生不必要代码。代码必要性与解决率在SWE-bench Verified无关，在DeepSWE负相关（Spearman -0.59）。仅用智能体可见测试剪枝可去除多数不必要代码但误删必要代码（召回67%、精确率46%），89%剪枝后补丁仍解决任务；让智能体自审更精确但效果更弱（召回36%、精确率66%）。",
+    "analysis": "研究挑战了'补丁大即过度编辑'的直觉，用行为级必要性而非行数衡量，发现额外编辑多为测试与文档等非行为性内容。模型间必要性差异大且与解决率关系不一致，说明解决率不能代表编辑质量。剪枝实验显示可见测试不足以完全判定必要性，存在信息不对称。",
+    "technical_value": "提供可复现的补丁单元级归因与必要性判定方法，对编码智能体评测指标设计与补丁精简工具有直接工程价值。",
+    "impact": "可能推动编码智能体基准增加代码必要性指标，影响智能体训练奖励设计与代码审查流程；对'过度编辑'的行业叙事提供更细粒度的实证修正。",
+    "keywords": [
+      "编码智能体",
+      "过度编辑",
+      "补丁归因",
+      "SWE-bench",
+      "代码必要性",
+      "剪枝"
+    ]
+  },
+  {
+    "id": "3ee86b0a056277e6",
+    "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+    "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alternative Reasoning Traces (DART), a trace-mining method that starts from a rejected trace, decomposes it into reasoning steps, and ranks them by position-weighted uncertainty. It then generates deliberately distinct alternative candidates for highly ranked steps using reference-answer guidance and a meta-thought before completing the resulting traces. On greedy-unsolved DeepMath-103K problems, DART recovers 37% more problems than MC sampling at a matched number of generated traces. Its estimated generation cost per recovered problem is nearly identical, while its cost per accepted trace is 30% lower. Post-training Llama-3.1-8B-Instruct on traces mined by DART achieves the highest point estimate in five of six evaluations across MATH-500 and AIME benchmarks. These results demonstrate that revisiting rejected traces with DART can expand problem coverage and provide effective post-training data.",
+    "published_at": "2026-11-25T18:59:11Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.34928v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 6,
+    "facts": "提出DART方法：从被拒绝的推理轨迹出发，分解为推理步骤并按位置加权不确定性排序，对高排名步骤借助参考答案引导和元思考生成刻意不同的替代候选，再补全轨迹。在DeepMath-103K贪心未解问题上，同等生成轨迹数下比蒙特卡洛采样多恢复37%的问题，每恢复问题成本几乎相同，每被接受轨迹成本低30%。用DART挖掘轨迹后训练Llama-3.1-8B-Instruct，在MATH-500与AIME六项评测中五项取得最高点估计。",
+    "analysis": "方法把'失败轨迹'视为可再利用资源，通过步骤级不确定性定位与受控多样化重写提升难题覆盖率，思路与拒绝采样、自洽性方法形成互补。成本指标显示其效率优势主要来自提高接受率而非降低单次生成开销。",
+    "technical_value": "提供可复用的轨迹挖掘与步骤级归因流程，对数学推理后训练数据构造有直接工程价值，且不依赖更强验证器。",
+    "impact": "若结果可复现，将降低难题推理数据获取成本，影响LLM数学后训练数据管线设计；但评测规模有限，需在更广基准上验证泛化性。",
+    "keywords": [
+      "数学推理",
+      "轨迹挖掘",
+      "拒绝采样",
+      "后训练数据",
+      "不确定性排序",
+      "DART"
+    ]
+  },
+  {
+    "id": "23983c109e875033",
+    "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20 domains, 100 scenarios vary group size, acoustics, and follow-up demands to form 800 cases (408 tool-augmented, 392 tool-free). Joint Task Success (JTS) requires all user goals, privacy boundaries, and terminal states to hold jointly, while Pure JTS further disallows unauthorized tool calls; Attribution, Threading, and Coordination (ATC) diagnostics localize failures. Across 13 voice agents, proprietary systems peak at 62.24\\% tool-free and 65.44\\% tool-augmented success, while open-weight models remain below 20\\%. ATC diagnostics show that open-weight models lag primarily in multi-turn attribution and threading, and controlled contrasts reveal that larger groups consistently degrade joint task success across capable systems. By coupling reactive multi-user simulation with verifiable session-level outcomes, $μ$-Bench provides a rigorous testbed for shared voice agents.",
+    "published_at": "2026-11-25T18:58:42Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.34920v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 6,
+    "facts": "提出μ-Bench，面向共享空间多用户语音智能体的闭环全双工评测基准。模拟参与者基于隔离的目标、知识与权限档案行动，并随智能体语音与工具结果自适应。覆盖20个领域、100个场景，变化组规模、声学条件与追问需求，共800个用例（408个含工具、392个无工具）。定义联合任务成功JTS与Pure JTS，以及归因、线程、协调ATC诊断。13个语音智能体中，专有系统最高62.24%（无工具）与65.44%（含工具），开源权重模型均低于20%；ATC显示开源模型主要落后于多轮归因与线程；更大组规模一致降低联合成功率。",
+    "analysis": "该基准填补了多用户、反应式、全双工语音交互评测的空白，JTS要求所有用户目标、隐私边界与终止状态同时成立，比单用户任务更贴近真实共享空间部署。ATC诊断提供了失败定位能力，组规模效应揭示了协调复杂度的非线性增长。",
+    "technical_value": "提供可验证的会话级联合成功指标与诊断维度，对多用户语音智能体训练与评测方法有直接参考价值。",
+    "impact": "对智能音箱、车载与公共空间语音助手的产品化评估有指导意义，凸显开源模型在多用户协调上的显著差距，可能推动相关训练数据与架构研究。",
+    "keywords": [
+      "多用户语音智能体",
+      "全双工交互",
+      "联合任务成功",
+      "隐私边界",
+      "基准评测",
+      "ATC诊断"
+    ]
+  },
+  {
+    "id": "66a40020bafa3220",
+    "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+    "summary": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is highly sensitive to both the method used to generate attack policies and the level of optimisation applied within that method. This rate ranged from 0.5\\% to 20.8\\% across optimisation levels of a single method (reinforcement learning), and from 6.4\\% to 23.0\\% across methods at their best observed optimisation level (optimised prompting vs.\\ transcript editing). Every attack policy was developed against proxy monitors only: all reported results show attacks transferring to the held-out GPT-5.4 target monitor. Our results suggest that monitor evasion evaluations can easily mislead: an evaluation using only basic attack methods may give false confidence that a monitor is strong. The sensitivity to attack-policy choice raises a problem: interpreting any particular result as evidence about deployment performance requires justification. The transcripts produced by attack policies are proxies for the dangerous behaviour a monitor must flag in deployment. These proxies can introduce visible artefacts, such as reasoning about a ``side task'' absent from the instructions shown to the monitor, that affect monitor judgements. Given the sensitivity above, the choice of proxy can change an evaluation's conclusion. Reading these results as evidence about deployment therefore requires a separate legitimacy argument for why the proxies are informative, including any justification of conservativeness. Making convincing arguments remains an open problem.",
+    "published_at": "2026-11-25T18:59:28Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.34934v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 6,
+    "facts": "以某已下线OpenAI监控器为案例评估，发现测得的假阴性率对攻击策略生成方法及其优化程度高度敏感：单一方法（强化学习）不同优化水平下假阴性率从0.5%到20.8%；各方法最佳优化水平下从6.4%到23.0%（优化提示与转录编辑对比）。所有攻击策略仅针对代理监控器开发，结果均显示可迁移至留出的GPT-5.4目标监控器。攻击策略产生的转录可能引入可见伪影（如推理监控器指令中不存在的'侧任务'），影响监控判断。",
+    "analysis": "研究揭示监控器规避评测的结论高度依赖攻击策略代理的质量与优化强度，仅用基础攻击方法可能高估监控器强度。将代理结果解读为部署性能需要额外的合法性论证，包括保守性 justification，目前仍是开放问题。",
+    "technical_value": "提供攻击策略敏感性量化的实证框架，对AI监控评测方法学有直接改进意义，强调需报告攻击策略优化水平。",
+    "impact": "对AI安全监控部署评估的可信度提出警示，可能推动评测标准要求多攻击策略与优化梯度报告，影响监控器上线决策流程。",
+    "keywords": [
+      "AI监控器",
+      "攻击策略",
+      "假阴性率",
+      "评测方法学",
+      "监控规避",
+      "AI安全"
+    ]
+  }
+]

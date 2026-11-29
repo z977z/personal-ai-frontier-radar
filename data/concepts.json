@@ -1158,5 +1158,21 @@
       "https://arxiv.org/abs/2611.34934v1",
       "https://huggingface.co/blog/agentic-evals"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "name_zh": "智能体评测与监控可信度",
+    "name_en": "Agent Evaluation and Monitor Trustworthiness",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "该概念指对AI智能体（编码、语音、多用户协作等）进行可验证评测，并对监控智能体行为的分类器进行可信度评估的方法学集合。本期事件集中体现为：编码智能体补丁必要性归因（DRA）、多用户语音智能体联合任务成功基准（μ-Bench）、监控器规避评测对攻击策略的敏感性分析，以及智能体评测体系构建与harness适配等实践内容。",
+    "why_now": "智能体从演示走向生产部署，解决率等单一指标已不足以反映编辑质量、多用户协调与安全监控可靠性；同时监控器评测结论被证明高度依赖攻击策略代理，行业需要更严谨的评测与归因方法。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2611.34875v1",
+      "https://arxiv.org/abs/2611.34920v1",
+      "https://arxiv.org/abs/2611.34934v1",
+      "https://huggingface.co/blog/agentic-evals",
+      "https://huggingface.co/blog/harness-adapters-at-scale"
+    ]
   }
 ]
