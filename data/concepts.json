@@ -1174,5 +1174,17 @@
       "https://huggingface.co/blog/agentic-evals",
       "https://huggingface.co/blog/harness-adapters-at-scale"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "name_zh": "权重空间编程",
+    "name_en": "Weight-Space Programming",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "指 AI agent 直接读取并编辑神经网络权重、无需梯度即可修复或修改模型行为的能力，Bench the Weights 将其作为可量化评测对象。",
+    "why_now": "前沿 agent 已能在受控基准上恢复大部分被注入 bug 造成的性能损失，且能力随模型版本与时间预算快速提升，使该能力从概念走向可测量。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2611.37936v1"
+    ]
   }
 ]

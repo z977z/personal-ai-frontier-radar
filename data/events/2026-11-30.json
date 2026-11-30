@@ -1,0 +1,132 @@
+[
+  {
+    "id": "90137d29dac35066",
+    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+    "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-injection agent has placed two or three targeted bugs. The bugs touch at most 3% of the weights, are hard to spot, resist simple workarounds and can be reversed exactly. A solver agent receives the modified network with 25 minutes and 50 forward passes on a CPU, no gradients and no indication that anything has been changed, and we score the share of the lost performance it recovers on a hidden test split. Across 19 frontier models running in their providers' harnesses, the best agent, GPT-6.2 Astra in Codex, recovers 80% on average and solves 30 to 31 of the 42 problems, with at least 75% recovery, while most models recover between 10% and 38%. Trajectory analysis shows that agents usually locate the bugs but often undo correct edits that do not yet improve the score. Performance increases with more time, from 25% to 83% for Gemini 4 Neon at two hours, and has improved quickly across model releases.",
+    "published_at": "2026-11-27T18:57:10Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.37936v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.4,
+    "ai_score": 8,
+    "facts": "论文提出 Bench the Weights 基准，包含 42 个公开预训练网络（覆盖 7 个领域，最大 2.3 亿参数），由 bug 注入 agent 植入 2-3 个隐蔽 bug，影响不超过 3% 权重。求解 agent 获得 25 分钟、CPU 上 50 次前向传播，无梯度、无变更提示，按隐藏测试集上恢复的性能比例评分。19 个前沿模型中最佳为 Codex 中的 GPT-6.2 Astra，平均恢复 80%，42 题中解出 30-31 题（至少 75% 恢复）；多数模型恢复 10%-38%。Gemini 4 Neon 在 2 小时时限下从 25% 提升到 83%。",
+    "analysis": "该工作把“权重空间编程”从概念验证推进到可量化评测，揭示了 agent 的关键行为缺陷：能定位 bug，却常撤销尚未提升分数的正确编辑，说明缺乏长程信用分配与中间状态保持能力。时间延长带来显著增益，暗示当前瓶颈更多在搜索与验证策略而非模型能力上限。",
+    "technical_value": "提供了首个针对无梯度权重编辑的标准化基准，bug 可精确逆转、影响面受控，便于区分定位能力与修复能力；对 agent 的轨迹分析为改进规划与自我验证机制提供依据。",
+    "impact": "若权重空间调试成熟，将改变模型维护、后训练修复与安全审计流程，减少对重训练和梯度的依赖；同时暴露的“撤销正确编辑”问题对通用 agent 的长期任务执行有普遍警示意义。",
+    "keywords": [
+      "权重空间编程",
+      "agent 基准",
+      "神经网络调试",
+      "无梯度编辑",
+      "bug 注入"
+    ]
+  },
+  {
+    "id": "6f3099abf69d3024",
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+    "published_at": "Tue, 10 Nov 2026 12:02:28 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 8,
+    "facts": "Google DeepMind 发布 AlphaProof Code，其 agent 用 Lean 编写三百万行证明，验证 Signal 核心加密。",
+    "analysis": "这是形式化验证在真实关键软件上的大规模落地案例，三百万行证明规模表明 agent 已能承担长程、高严谨性任务；选择 Signal 加密核心意味着验证对象具有高安全敏感度。",
+    "technical_value": "展示了 agent 生成大规模形式化证明的可行性，为软件深度验证提供可扩展方法，可能改变关键基础设施的 assurance 流程。",
+    "impact": "对密码学与安全软件的可信度有直接提升意义，也标志 AI 在软件正确性保证领域从辅助走向主力。",
+    "keywords": [
+      "形式化验证",
+      "Lean",
+      "AlphaProof",
+      "加密验证",
+      "软件正确性"
+    ]
+  },
+  {
+    "id": "6b75bcd7c974e7ac",
+    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+    "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io",
+    "published_at": "2026-11-27T18:58:09Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.37941v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.9,
+    "ai_score": 7,
+    "facts": "COMPASS 通过“编译任务场”桥接 VLM agent 推理与灵巧操作策略：执行前 agent 将指令与场景推理编译为策略动作空间上的有状态势场；运行时该场评估冻结视觉运动策略提出的动作块，保留有进展的块、修正偏离 agent 决策的块，并在接近目标时让策略完全控制。控制回路中无 agent 查询。四个真实双臂任务上平均成功率从 6.7% 提升至 76.7%。",
+    "analysis": "核心思路是把慢速高层推理离线化、编译成可实时评估的势场，从而避免 VLM 进入控制回路带来的延迟，同时保留策略在接触丰富操作中的反应性与鲁棒性。成功率提升幅度极大，说明此前失败主要源于推理与执行脱节而非底层策略能力不足。",
+    "technical_value": "提出“编译势场”这一中间表示，兼顾 agent 的语义决策与策略的实时控制；冻结策略加动作块筛选的设计便于复用现有模型，工程可落地性较强。",
+    "impact": "为具身智能中“慢推理+快控制”的分层架构提供了可复现范式，有望推动家庭与工业双臂操作任务的实际部署。",
+    "keywords": [
+      "VLM agent",
+      "灵巧操作",
+      "任务场",
+      "动作块筛选",
+      "双臂机器人"
+    ]
+  },
+  {
+    "id": "4f112d412d7d6095",
+    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+    "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse",
+    "published_at": "2026-11-27T18:59:57Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.37957v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 7,
+    "facts": "MultiVerse 是跨服务任务委派基准，在自包含沙箱中模拟 35 个真实服务、809 个工具，任务含行为指令与多轮设置，测试 agent 是否向不情愿的用户模拟器索取缺失信息。在 1 个裸 harness 与 4 个终端用户 harness 下比较 9 个闭源与 3 个开源模型。最强模型-harness 组合平均成功率 70.0%，开源模型为 52.4%。多轮设置中 29.5% 的尝试在未向用户咨询必要信息的情况下结束。没有 harness 始终最优，终端用户 harness 平均表现与裸 harness 接近。",
+    "analysis": "该基准强调可信评测：区分 agent 失败与基础设施、harness 集成、用户模拟器或验证器引入的错误。结果显示 harness 对特定组合影响巨大但平均无系统性优势，说明模型与 harness 的适配是独立变量；信息索取失败率高暴露了 agent 主动澄清意愿不足这一共性短板。",
+    "technical_value": "提供多服务、多轮、多 harness 的可控评测环境，支持行为指令遵循与信息获取能力的分项诊断，对 agent 评测方法论有直接贡献。",
+    "impact": "为工具使用 agent 的选型与 harness 设计提供实证依据，推动行业关注“澄清式交互”与评测归因，而非仅看单一成功率数字。",
+    "keywords": [
+      "工具使用基准",
+      "多轮交互",
+      "harness 对比",
+      "可信评测",
+      "跨服务委派"
+    ]
+  },
+  {
+    "id": "32a0bed49955479e",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "published_at": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 7,
+    "facts": "Google DeepMind 博客称使用 agent 团队与形式化验证改进聚变与化学领域的量子算法。",
+    "analysis": "将 agent 生成与形式化验证结合，可缓解量子算法设计中正确性难以检验的问题；聚变与化学是量子计算潜在高价值场景，选择具有明确应用导向。",
+    "technical_value": "agent 团队搜索加形式化验证的组合，为算法发现提供了可验证的自动化路径，降低对人工证明的依赖。",
+    "impact": "若方法可推广，将加速量子算法从理论到应用的转化，并强化形式化方法在科学发现中的角色。",
+    "keywords": [
+      "量子算法",
+      "形式化验证",
+      "agent 团队",
+      "聚变",
+      "化学"
+    ]
+  }
+]
