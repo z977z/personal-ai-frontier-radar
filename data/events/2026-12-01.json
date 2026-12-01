@@ -1,0 +1,128 @@
+[
+  {
+    "id": "5e67c12686eae2b0",
+    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "summary": "",
+    "published_at": "Tue, 01 Dec 2026 15:56:55 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.8,
+    "ai_score": 7,
+    "facts": "AllenAI 在 Hugging Face 官方博客发布 DR Tulu 2，称其为在多样化模拟环境中训练的开源深度研究智能体（deep research agent）。",
+    "analysis": "开源深度研究智能体是当前 agent 赛道的高价值方向，'多样化模拟环境训练'暗示其采用可扩展的合成环境进行强化学习或轨迹蒸馏，可能缓解真实网络数据稀缺与不可复现问题。",
+    "technical_value": "若其训练环境与权重开源，可作为研究型 agent 的可复现基线，推动搜索-推理-报告生成一体化流程的标准化。",
+    "impact": "对开源 agent 生态有正向推动，可能成为深度研究类应用的参考实现。",
+    "keywords": [
+      "deep research",
+      "open source agent",
+      "simulated environments",
+      "AllenAI"
+    ]
+  },
+  {
+    "id": "6f3099abf69d3024",
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+    "published_at": "Tue, 10 Nov 2026 12:02:28 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 7,
+    "facts": "Google DeepMind 发布 AlphaProof Code，其 agent 用 Lean 编写三百万行证明，验证 Signal 核心加密实现。",
+    "analysis": "这是形式化验证在真实生产级密码学软件上的大规模落地，证明规模与目标对象（Signal 加密）均具标志性，体现 agent 在长程、严格约束任务上的能力跃迁。",
+    "technical_value": "展示了 LLM agent 生成大规模形式化证明的可行性，为高保障软件验证提供新路径。",
+    "impact": "对安全关键软件工程影响深远，可能推动形式化方法从学术走向工业常规流程。",
+    "keywords": [
+      "AlphaProof",
+      "Lean",
+      "formal verification",
+      "Signal",
+      "cryptography"
+    ]
+  },
+  {
+    "id": "4f53261d2a7f19c4",
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
+    "published_at": "2026-11-30T18:59:51Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.41910v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 6.5,
+    "facts": "arXiv 论文提出 SelfGuard，将多模态越狱检测建模为自监督偏差建模，仅用良性数据训练，通过受控变换合成伪有害样本，覆盖跨模态语义不一致、格式操纵、语义毒性三类线索，并用多任务自监督学习互补偏差统计量；代码已开源。",
+    "analysis": "核心思路是把'有害性检测'转为'偏离良性流形的检测'，规避有害样本稀缺与快速演化问题，方法论上具有可迁移性。",
+    "technical_value": "自监督+伪有害样本合成范式可复用于其他安全检测任务，开源代码利于复现与基线对比。",
+    "impact": "对 MLLM 安全防护有直接工程价值，但实际鲁棒性需在对抗自适应攻击下验证。",
+    "keywords": [
+      "jailbreak detection",
+      "multimodal LLM",
+      "self-supervised",
+      "deviation modeling"
+    ]
+  },
+  {
+    "id": "42492afeb0c9f3e5",
+    "title": "MExAS: Measuring Exhaustive Agentic Search",
+    "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scale corpus. This setting is particularly important in high-stakes domains such as law and medicine, where failing to retrieve even a single relevant legal case or treatment option can have serious consequences. To address this gap, we introduce MExAS, a benchmark for systematically evaluating the exhaustive search capabilities of agents. MExAS introduces exhaustive search tasks over 10 corpora in fact-checking, programming, law, and medicine. Using MExAS, we evaluate the performance of frontier search agents built with the Codex and Claude Code harnesses. Our results show that all agents struggle on exhaustive search tasks, with the top performing Opus 5.5 reaching just 64.4% F1. Importantly, our analysis reveals misleading behavior, as Codex agents rarely acknowledge that their results may be incomplete even when reviewing less than 50% of the corpus. These findings underscore the limitations of existing agents in tackling exhaustive search tasks. Our codebase and data are publicly available at: https://huggingface.co/datasets/CogComp/MExAS",
+    "published_at": "2026-11-30T18:48:23Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2611.41869v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 6.5,
+    "facts": "arXiv 论文提出 MExAS 基准，覆盖事实核查、编程、法律、医学四领域共 10 个语料库，评估 Codex 与 Claude Code 框架下的前沿搜索 agent 的穷尽式搜索能力；最佳 Opus 5.5 仅达 64.4% F1，且 Codex agent 在仅审阅不足 50% 语料时很少承认结果可能不完整。",
+    "analysis": "揭示了 agentic search 的关键盲区：召回完备性与置信度校准。'不承认不完整'属于典型的过度自信失败模式，对高风险领域部署构成实质风险。",
+    "technical_value": "提供了可复用的穷尽搜索评测框架与数据集，填补了 agent 评测中召回完备性维度的空白。",
+    "impact": "对法律、医疗等高 stakes 场景的 agent 落地有警示意义，推动评测从'答案正确'转向'覆盖完整+校准可信'。",
+    "keywords": [
+      "agentic search",
+      "exhaustive search",
+      "benchmark",
+      "calibration"
+    ]
+  },
+  {
+    "id": "32a0bed49955479e",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "published_at": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 6.5,
+    "facts": "Google DeepMind 博客介绍使用 agent 团队与形式化验证改进聚变与化学领域的量子算法。",
+    "analysis": "agent+形式化验证的组合把 AI 从'生成候选'推进到'可证明正确'，是科学发现自动化的高价值范式。",
+    "technical_value": "形式化验证为 agent 输出提供正确性保证，降低科学计算中错误传播风险。",
+    "impact": "对量子算法与科学计算领域有示范效应，强化'AI for Science + 可验证性'路线。",
+    "keywords": [
+      "quantum algorithms",
+      "formal verification",
+      "agent teams",
+      "AI for Science"
+    ]
+  }
+]

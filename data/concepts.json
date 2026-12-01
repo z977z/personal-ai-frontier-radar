@@ -1186,5 +1186,18 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2611.37936v1"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "name_zh": "智能体形式化验证",
+    "name_en": "Agentic Formal Verification",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "由 LLM 智能体生成形式化证明（如 Lean），并借助证明检查器保证正确性，把 AI 的生成能力与数学上的可验证性结合，用于软件、密码学与科学算法的正确性保障。",
+    "why_now": "AlphaProof Code 用 agent 生成三百万行 Lean 证明验证 Signal 加密，DeepMind 同时用 agent+形式化验证改进量子算法，标志该范式从研究演示走向真实高保障软件。",
+    "evidence_urls": [
+      "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    ]
   }
 ]
