@@ -1,0 +1,131 @@
+[
+  {
+    "id": "561172617fc658a4",
+    "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+    "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying evidence acquisition within a site. We measure task success across representative large language models (LLMs) and agent harnesses and inspect selected trajectories for acquisition failures. Our analysis shows that agents can reach the right resource yet fail to inspect the views or moments needed to answer the question. These findings point to evidence selection and observation coverage as practical targets for improving search agents and motivate examining acquisition behavior alongside answer quality. We will open-source the evaluation code soon. The benchmark dataset is available at https://huggingface.co/datasets/John1208/InSite-Bench.",
+    "published_at": "2026-12-01T18:59:57Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.02456v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.3,
+    "ai_score": 7,
+    "facts": "论文提出 InSite-Bench，包含 145 个真实网站上的 802 个任务，每个任务指定起始 URL 和站点内来源边界，用于评估搜索智能体的证据获取能力；作者在代表性 LLM 与智能体框架上测量任务成功率并检查轨迹，发现智能体能够到达正确资源，却未能查看回答问题所需的视图或时刻；评估代码将开源，数据集发布于 https://huggingface.co/datasets/John1208/InSite-Bench。",
+    "analysis": "该工作把端到端搜索评估拆解为“来源发现”与“证据获取”两个可诊断环节，指出当前智能体的瓶颈已从找对页面转向在页面内选对证据、覆盖足够观察范围。这为搜索智能体的失败归因提供了细粒度基准，也提示仅优化检索召回不足以提升最终答案质量。",
+    "technical_value": "提供站点内证据获取的可复现基准与轨迹诊断方法，可作为搜索智能体证据选择与观察覆盖模块的评测标准。",
+    "impact": "推动搜索智能体评估从答案准确率扩展到获取行为质量，对浏览器智能体、深度研究类产品的迭代有直接参考价值。",
+    "keywords": [
+      "搜索智能体",
+      "证据获取",
+      "基准评测",
+      "多模态",
+      "观察覆盖"
+    ]
+  },
+  {
+    "id": "2be7808d24bb4a77",
+    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+    "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agentic framework that delegates 3D spatial computation from the VLM to external modules, replacing multi-turn code generation with direct answering from compact text. Given a question, the VLM selects the relevant objects, keyframes, and viewpoint, whose 3D positions and motion are then computed and summarized in a compact text graph. The VLM prefills the video, question, and text graph only once and reuses the resulting KV cache to generate multiple answers in parallel for majority voting, substantially reducing redundant computation and inference latency. Without any training, SpatialPaw generalizes across model families and backbones from 0.8B to 125B. With a 4B backbone, it ranks first across seven benchmarks, outperforming spatially fine-tuned models and training-based agents while running 2.7x-7.1x faster than training-free agents, and at 125B it achieves accuracy competitive with recent multi-step agents while running up to 10.6x faster.",
+    "published_at": "2026-12-01T18:59:27Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.02447v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.3,
+    "ai_score": 7,
+    "facts": "论文提出 SpatialPaw，一种免训练智能体框架，将 3D 空间计算从 VLM 委托给外部模块，用紧凑文本图替代多轮代码生成；VLM 选择相关物体、关键帧和视角，其 3D 位置与运动被计算并汇总为文本图，VLM 仅预填一次视频、问题和文本图并复用 KV 缓存并行生成多个答案做多数投票；无需训练即可跨 0.8B 至 125B 模型泛化，4B 骨干在七个基准上排名第一，比免训练智能体快 2.7 至 7.1 倍，125B 时精度与近期多步智能体相当且快至 10.6 倍。",
+    "analysis": "该工作针对多步空间智能体的多轮解码与工具延迟问题，用“委托计算+单次预填+并行投票”替代迭代式代码生成，在轻量 VLM 上尤其有效。其意义在于证明免训练条件下通过架构设计而非模型规模即可获得强空间推理，降低了空间智能体的部署门槛。",
+    "technical_value": "KV 缓存复用与并行多数投票的组合可显著降低推理延迟，文本图作为中间表示便于跨模型迁移，具备较强工程可复用性。",
+    "impact": "对机器人、视频理解与边缘端空间推理应用有直接价值，可能推动轻量 VLM 承担更多智能体任务。",
+    "keywords": [
+      "空间推理",
+      "免训练智能体",
+      "视觉语言模型",
+      "KV 缓存复用",
+      "多数投票"
+    ]
+  },
+  {
+    "id": "da0a68ec66aa3b18",
+    "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+    "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The extension is credited with raising AIME 2024 accuracy of s1-32B from 50.0% to 56.7%. Prior work has already reported that most of the scaling comes from the cap and that forced extension is unreliable; we do not claim that as new. We measure how large the extension effect is and how much of what single runs show is noise, using about 410,000 generated answers from ten open models and a paired re-analysis of the s1 authors' released outputs. (i) With s1-32B on 150 competition problems and four runs, where each forcing level continues the same trace, four forced Waits change accuracy by +0.67 points (95% CI [-0.67, +2.00]) for 28% more thinking tokens: equivalent to zero within a pre-specified +/-5-point margin, and excluding a gain of the published size. (ii) On the same traces, cutting thinking at 2,000 tokens costs 10.8 points [7.3, 14.7]: the scaling curve is a truncation curve. (iii) In the authors' own files the headline gain is two problems of 30 (exact p=0.50), and none of 42 forcing comparisons is significant. (iv) Across six reasoning models at an 8,192-token budget the effect is small and positive (+1.24 points [+0.62, +1.89]), comes from two models, and changes sign with how capped traces are scored. (v) Identical greedy requests flip the grade of 3-7% of reasoning-model answers, and a simulated 30-problem study reports a gain of at least 6.7 points 6% of the time with paired traces and 23% with separate runs when the true effect is +0.67. Forcing fails clearly in one case, a small distilled model driven to loop until the cap; elsewhere it mostly",
+    "published_at": "2026-12-01T18:58:48Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.02436v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.0,
+    "ai_score": 6,
+    "facts": "论文基于十个开源模型约 41 万条生成答案及对 s1 作者公开输出的配对再分析，测量 budget forcing 中强制“Wait”扩展的效果与单次运行噪声；s1-32B 在 150 道竞赛题四次运行中，四次强制 Wait 使准确率变化 +0.67 点（95% CI [-0.67, +2.00]），思考 token 增加 28%；在 2000 token 处截断思考损失 10.8 点；作者文件中头条增益为 30 题中的 2 题（精确 p=0.50），42 项强制比较均不显著；六个推理模型在 8192 token 预算下效应为 +1.24 点，来自两个模型且随评分方式变号；相同贪心请求会使 3-7% 的答案评分翻转。",
+    "analysis": "该研究以大规模配对实验和置信区间方法质疑强制延长思考的收益，指出此前报告的提升可能主要来自 token 上限截断效应与运行间噪声。其方法论价值在于为推理时计算扩展的评估设定了更严格的统计标准，提醒社区区分真实效应与选择偏差。",
+    "technical_value": "提供配对轨迹分析与噪声模拟框架，可用于复核其他推理时扩展技术的效应量，避免小样本结论误导。",
+    "impact": "对推理模型训练与评测实践有纠偏意义，可能促使厂商在报告推理增强效果时披露置信区间与多次运行结果。",
+    "keywords": [
+      "budget forcing",
+      "推理时计算",
+      "统计显著性",
+      "噪声",
+      "评测方法"
+    ]
+  },
+  {
+    "id": "045e852b21479979",
+    "title": "WASD: Writing Agents Steer Dreams",
+    "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (WAM) by selectively rewriting its imagined future. This interface works across WAMs, improving recovery success by 15.3% absolute over the same correction in language. WASD has two variants: WASD-Zero and WASD-Tune. In WASD-Zero, the agent reads and edits predicted futures once before and once during execution, without retraining. On LIBERO-Recover, it raises OpenWAM from 52.2% to 67.0% and Cosmos from 42.7% to 61.4%, matching oracle guidance with over 40 times fewer tokens than an agent harness. However, even with oracle guidance throughout execution, some failures remain unresolved, suggesting that guidance alone cannot compensate for missing specific execution skills. WASD-Tune therefore additionally incorporates automatically generated successful guided rollouts and a small amount of agent-generated skill data into post-training and calibrates the applicability of runtime guidance, reaching a state-of-the-art 71.8% and exceeding naive post-training (50.1%). Real-robot experiments further demonstrate the effectiveness of the approach. Project website: https://wasd-tasl.github.io/ .",
+    "published_at": "2026-12-01T18:59:27Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.02446v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.9,
+    "ai_score": 6,
+    "facts": "论文提出 WASD，通过选择性改写世界动作模型（WAM）想象的未来来引导其行为，该接口跨 WAM 通用，比语言纠正的恢复成功率绝对提升 15.3%；WASD-Zero 无需重训，在 LIBERO-Recover 上将 OpenWAM 从 52.2% 提升至 67.0%，Cosmos 从 42.7% 提升至 61.4%，token 用量比智能体框架少 40 倍以上；WASD-Tune 将自动生成的成功引导轨迹与少量智能体技能数据纳入后训练并校准运行时引导适用性，达到 71.8% 的最优水平，超过朴素后训练的 50.1%；并有真机实验。",
+    "analysis": "该工作提出用“改写想象未来”作为通用智能体与机器人基础模型之间的轻量接口，兼顾慢速通用推理与快速闭环控制。结果同时表明仅靠引导无法弥补缺失的执行技能，因此需要后训练补充技能数据，这一发现对分层机器人控制架构设计有指导意义。",
+    "technical_value": "",
+    "impact": "为通用智能体与机器人基础模型的协同提供了可落地的接口范式，对具身智能系统的恢复能力与部署成本有实际影响。",
+    "keywords": [
+      "世界动作模型",
+      "机器人基础模型",
+      "智能体引导",
+      "后训练",
+      "闭环控制"
+    ]
+  },
+  {
+    "id": "32a0bed49955479e",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "published_at": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 6,
+    "facts": "Google DeepMind 博客称使用智能体团队与形式化验证改进聚变与化学领域的量子算法。",
+    "analysis": "该动态显示智能体与形式化验证结合正从软件验证扩展到科学算法发现，若属实，可缩短量子算法设计迭代周期。但博客未披露具体算法、验证规模与可复现细节，需谨慎看待其成熟度。",
+    "technical_value": "智能体生成候选算法加形式化验证筛选的流程，可迁移至其他需要严格正确性保证的算法搜索场景。",
+    "impact": "对量子计算与科学发现自动化方向有信号意义，但短期落地仍依赖领域专家与验证基础设施。",
+    "keywords": [
+      "量子算法",
+      "智能体团队",
+      "形式化验证",
+      "科学发现"
+    ]
+  }
+]

@@ -1199,5 +1199,17 @@
       "https://deepmind.google/blog/introducing-alphaproof-code/",
       "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "name_zh": "智能体证据获取",
+    "name_en": "Agentic Evidence Acquisition",
+    "score": 7,
+    "maturity": "Emerging",
+    "explanation": "指搜索智能体在定位到相关来源后，在站点内部选择正确视图、时刻与证据以支撑推理的能力，区别于单纯的来源发现与检索召回。",
+    "why_now": "InSite-Bench 等工作表明智能体常能到达正确资源却漏看关键证据，证据选择与观察覆盖成为搜索智能体的新瓶颈，评测正从答案准确率转向获取行为质量。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.02456v1"
+    ]
   }
 ]
