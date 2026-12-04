@@ -1,0 +1,137 @@
+[
+  {
+    "id": "5b5c0f45587b4ccb",
+    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and what it discovers when it does. In SpatialDarwin, a VLM coding agent evolves the spatial reasoning harness around a frozen policy under three conditions: prompt-alone, prompt-and-tools, and prompt + tools + code. Evolution improves held-out performance in every condition. Across independent runs, the harnesses converge on well-known multi-view procedures and evolved tools echo classical vision, including SIFT matching and optical flow. Starting from a minimal seed harness, our evolved harnesses approach the strongest expert-designed harness on MMSI-Bench (69.3% mean over three runs vs 70.6%) while using more than 12x fewer inference tokens per question. Because it reflects the structure of the problem rather than quirks of a benchmark or model, it transfers zero-shot to five unseen benchmarks and five unseen policies. Project page: [https://spatialdarwin.github.io](https://spatialdarwin.github.io)",
+    "published_at": "2026-12-02T18:55:16Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.04338v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.3,
+    "ai_score": 8,
+    "facts": "论文提出SpatialDarwin，让VLM编码智能体在冻结策略下自动演化空间推理harness，覆盖prompt-alone、prompt+tools、prompt+tools+code三种条件。演化在每种条件下均提升留出集表现；独立运行收敛到多视图流程，演化工具复现SIFT匹配与光流等经典视觉方法。从最小种子harness出发，在MMSI-Bench上三次运行均值69.3%，接近最强专家harness的70.6%，而每题推理token减少12倍以上；零样本迁移到5个未见基准和5个未见策略。",
+    "analysis": "核心洞察是把空间推理差距归因于程序性组合而非感知，并用自主演化harness来搜索组合方式。这相当于把提示工程/工具编排变成可自动搜索的优化对象，且演化结果与经典视觉算法收敛，说明搜索空间有结构性。12倍token节省与接近专家水平并存，暗示当前专家harness存在大量冗余。零样本迁移声明若成立，则方法反映问题结构而非基准或模型特性。",
+    "technical_value": "高。提供可复用的harness自动演化范式：冻结策略+编码智能体搜索工具与代码组合，降低对人工设计流程的依赖，并显著压缩推理成本。对VLM空间推理、工具增强推理、智能体自动优化均有直接借鉴意义。",
+    "impact": "可能推动空间推理从手工harness转向自动演化，降低部署成本并提升跨模型泛化；对机器人、具身智能、多视图理解等需要空间组合的任务有外溢价值。",
+    "keywords": [
+      "空间推理",
+      "VLM",
+      "harness演化",
+      "编码智能体",
+      "工具增强",
+      "零样本迁移",
+      "token效率"
+    ]
+  },
+  {
+    "id": "14f6d0bbc6dd5faf",
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its intended effect. The agent can therefore predict the next action from the instruction and its previous actions without reading the current screen. To address this, we introduce Grounded Policy Learning (GPL), a simple, yet effective reinforcement learning framework that rewards a CUA for actions that match the current screen rather than for actions that are merely plausible for the given task. Specifically, to prevent the agent from earning this reward without reading the screen, GPL first constructs counterfactual state pairs and then trains the agent using the pairs. Each pair keeps the instruction and previous actions the same and contrasts a screenshot and the screen description that the agent writes before acting with a realistic variant. The variant replaces either one sentence of the description with a sentence that describes the previous or next screen, or one interface element in the screenshot with a similar element from another screenshot. We also introduce a new benchmark called CUASense, whose screen sensitivity index measures how much the actions of a CUA change when only the current screenshot is edited. With only 1K AgentNet demonstrations, GPL improves the OSWorld-Verified success rate from 37.6% to 48.0% on Qwen3.5-9B and from 63.6% to 68.3% on UI-Venus-2-9B, while increasing screen sensitivity index from 54.7 to 63.0 on Qwen3.5-9B.",
+    "published_at": "2026-12-02T18:59:45Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.04357v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 7,
+    "facts": "论文指出计算机使用智能体（CUA）常采取对任务合理但未基于当前屏幕的动作，归因于人类演示模仿学习。提出Grounded Policy Learning（GPL），用反事实状态对训练：保持指令与历史动作不变，对比真实截图/描述与替换一句描述或一个界面元素的变体，奖励与当前屏幕匹配的动作。新基准CUASense用屏幕敏感度指数衡量仅编辑截图时动作变化程度。仅用1K AgentNet演示，OSWorld-Verified成功率Qwen3.5-9B从37.6%升至48.0%，UI-Venus-2-9B从63.6%升至68.3%；Qwen3.5-9B屏幕敏感度指数从54.7升至63.0。",
+    "analysis": "问题诊断精准：模仿学习数据中动作几乎总有效，导致智能体可绕过读屏。GPL用反事实对比强制依赖当前屏幕，是RL与对比学习的轻量结合。CUASense的屏幕敏感度指数提供了可量化的接地度量，弥补仅看成功率的盲区。1K演示即获显著提升，说明数据效率高。",
+    "technical_value": "高。反事实状态对构造简单通用，可迁移到其他感知-动作接地问题；屏幕敏感度指数是可复用的评测维度。对CUA训练管线有直接工程价值。",
+    "impact": "提升桌面智能体可靠性与安全性，减少“看似合理但脱离屏幕”的幻觉动作；CUASense可能成为CUA评测标准组件。",
+    "keywords": [
+      "计算机使用智能体",
+      "接地策略学习",
+      "强化学习",
+      "反事实对比",
+      "屏幕敏感度",
+      "OSWorld",
+      "CUASense"
+    ]
+  },
+  {
+    "id": "6f3099abf69d3024",
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+    "published_at": "Tue, 10 Nov 2026 12:02:28 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 7,
+    "facts": "Google DeepMind发布AlphaProof Code，称其智能体用Lean编写三百万行证明，验证Signal核心加密。",
+    "analysis": "这是AI形式化验证在真实安全关键代码上的大规模案例。三百万行证明规模空前，说明智能体可承担长程、深度证明工程。验证Signal加密核心具有高可信度背书意义，但摘要未披露证明覆盖率、人工介入比例与耗时。",
+    "technical_value": "高。展示智能体+Lean在工业级密码学代码验证的可行性，为软件形式化验证提供可复制路径。",
+    "impact": "可能推动安全关键软件采用AI辅助形式化验证，改变密码学与系统软件的 assurance 实践。",
+    "keywords": [
+      "AlphaProof Code",
+      "Lean",
+      "形式化验证",
+      "Signal",
+      "密码学",
+      "智能体"
+    ]
+  },
+  {
+    "id": "32a0bed49955479e",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+    "published_at": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 6,
+    "facts": "Google DeepMind博客称使用智能体团队与形式化验证改进聚变与化学领域的量子算法。",
+    "analysis": "摘要极简，仅能确认方向：多智能体协作+形式化验证用于量子算法设计。形式化验证可保证算法正确性，智能体团队可加速搜索。具体算法、提升幅度与验证方法未披露，判断需谨慎。",
+    "technical_value": "中高。智能体+形式化验证的组合若可复现，对量子算法发现与科学计算有方法论价值，但缺乏细节难以评估。",
+    "impact": "若落地，可能加速量子算法在能源与材料领域的应用；当前信息不足以判断影响范围。",
+    "keywords": [
+      "量子算法",
+      "智能体团队",
+      "形式化验证",
+      "聚变",
+      "化学"
+    ]
+  },
+  {
+    "id": "21d1374e5764251f",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "summary": "",
+    "published_at": "Thu, 03 Dec 2026 15:55:32 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 6,
+    "facts": "Hugging Face博客介绍Molmo 3，称将3D理解与grounding引入开放视觉语言模型。",
+    "analysis": "开放VLM加入3D理解与grounding，填补开源模型在空间/三维定位能力的空白。摘要缺失，具体架构、基准与权重开放程度未知。",
+    "technical_value": "中高。若权重与数据开放，可推动具身智能与3D场景理解的开源研究。",
+    "impact": "可能增强开源VLM在机器人与AR场景的可用性。",
+    "keywords": [
+      "Molmo 3",
+      "3D理解",
+      "grounding",
+      "开源VLM",
+      "视觉语言模型"
+    ]
+  }
+]

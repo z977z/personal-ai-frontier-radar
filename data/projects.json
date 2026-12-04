@@ -2036,5 +2036,27 @@
     "code_size": "约 3000-5000 行",
     "v2": "加入自动证据定位模型与智能体改进建议，支持多站点批量回归与 CI 集成。",
     "status": "idea"
+  },
+  {
+    "date": "2026-12-04",
+    "name_zh": "Harness演化工作台",
+    "name_en": "Harness Evolution Workbench",
+    "tagline": "冻结模型，演化外围，用更少token逼近专家流程",
+    "why_today": "SpatialDarwin显示自动演化harness可在多条件下稳定提升并零样本迁移，且token节省12倍以上；编码智能体与形式化验证工具链已成熟到可支撑自动搜索与校验。",
+    "scenarios": [
+      "VLM空间推理流程自动优化",
+      "企业文档/表格理解pipeline调优",
+      "智能体工具编排的自动搜索与压缩",
+      "跨模型harness迁移与成本优化"
+    ],
+    "flow": "定义任务与留出集→提供最小种子harness→编码智能体在prompt/tools/code三档条件下生成候选→在冻结策略上批量评测→按效果与token成本筛选→多轮演化收敛→导出harness并做跨基准/跨模型零样本验证",
+    "ai_role": "编码智能体负责生成与修改harness代码及工具；评测模型作为冻结策略提供反馈信号；可引入形式化或单元测试校验工具正确性。",
+    "stack": "Python、VLM API/本地推理、评测框架（如自定义留出集与token计量）、代码沙箱、可选Lean/单元测试校验、实验追踪",
+    "mvp": "单任务单模型：最小种子harness+编码智能体演化循环+留出集评测+token计量，产出对比专家基线的报告",
+    "difficulty": "中高",
+    "time": "4-8周",
+    "code_size": "约5k-15k行（含评测与沙箱）",
+    "v2": "多任务多模型并行演化、harness组件库与复用、成本感知搜索、自动生成回归测试、跨基准迁移评估仪表盘",
+    "status": "idea"
   }
 ]

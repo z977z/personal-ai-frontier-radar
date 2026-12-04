@@ -1211,5 +1211,18 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.02456v1"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "name_zh": "自主harness演化",
+    "name_en": "Autonomous Harness Evolution",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "指在冻结基础模型的前提下，由编码智能体自动搜索、生成并迭代模型外围的提示、工具与代码组合（harness），以提升特定任务表现并压缩推理成本。SpatialDarwin证明该范式可在空间推理上逼近专家手工harness且token效率大幅提升。",
+    "why_now": "前沿模型能力趋同，性能差距更多来自程序性组合而非感知；同时推理成本成为部署瓶颈，自动演化harness可同时优化效果与效率，且编码智能体能力已足以承担该搜索。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.04338v1",
+      "https://spatialdarwin.github.io"
+    ]
   }
 ]
