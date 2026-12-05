@@ -1,0 +1,133 @@
+[
+  {
+    "id": "474b214a866464c9",
+    "title": "Agentic Geometric Perception",
+    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
+    "published_at": "2026-12-03T18:59:57Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.06322v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.8,
+    "ai_score": 8.5,
+    "facts": "论文提出Agentic Geometric Perception，让现成编码智能体在测试时针对每张图像或视频编写并执行推理程序，动态组合已有几何感知方法作为工具，无需任务特定训练。在相机与物体位姿估计、点跟踪、视图合成等12项任务、16个基准设置中，15项优于最强现有方法，最高精度提升5.8倍。",
+    "analysis": "该工作把'智能体编排工具'从语言任务迁移到几何感知，核心创新是让推理流程本身成为搜索对象，而非固定pipeline。其优势在于对野外异常输入的鲁棒性和错误自纠正能力，但依赖编码智能体的程序生成质量，且测试时计算开销与可复现性需进一步评估。",
+    "technical_value": "高。提供了一种通用范式：将传统几何方法封装为工具，由智能体按样本自适应组合，可能降低对端到端专用模型训练的依赖，并为几何推理提供可解释的程序轨迹。",
+    "impact": "若可泛化，将影响3D视觉、SLAM、AR/VR内容生成等领域的工程范式，推动'智能体+工具库'替代单一前馈模型。",
+    "keywords": [
+      "智能体",
+      "几何感知",
+      "测试时计算",
+      "工具编排",
+      "位姿估计",
+      "点跟踪"
+    ]
+  },
+  {
+    "id": "3a61bc8a6c3bae9b",
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the objects, with everything else blanked out. Is that enough for a video language model (VLM), and if not, what else does it need to see? To address this question, we analyze object-centric reasoning in VLMs, tracing which visual tokens carry information about individual objects. For this analysis, we build two synthetic video benchmarks with training splits and exact per-object masks, one on physical plausibility, and one on causes, counterfactuals and counts. We train two state-of-the-art VLMs, Qwen3-VL-8B and InternVL3.5-8B, on the training splits of both benchmarks with a single recipe, varying only which visual tokens they see. We find that object tokens alone fall short of the full-token counterparts, but adding the halo of tokens around each object closes the gap. Our analysis shows that the vision encoder places object information in surrounding tokens, selected by position rather than image content, through their direct attention to the object. Building on these findings, we propose HaloTok, a token pruning method that uses a small trained head to predict object locations, keeps those tokens with their halo, and drops all other patches before the vision encoder. Across both synthetic benchmarks and real videos from Perception Test, HaloTok performs comparably to the full-token models for both VLMs, with no significant loss in any setting, using about half the tokens and up to twice the training speed.",
+    "published_at": "2026-12-03T18:56:49Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.06293v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 7.8,
+    "facts": "论文分析VLM在物体中心视频推理中的视觉token作用，构建两个带精确逐物体掩码的合成视频基准，训练Qwen3-VL-8B与InternVL3.5-8B。发现仅保留物体token不足，加入物体周围'光晕'token可弥补差距；据此提出HaloTok，用小型训练头预测物体位置，在视觉编码器前保留物体及其光晕token、丢弃其余patch。在合成基准与Perception Test真实视频上性能与全token模型相当，token用量约减半，训练速度最高提升2倍。",
+    "analysis": "该研究揭示了视觉编码器将物体信息分布在周边位置选择而非内容选择的token中，这一发现对VLM token压缩与高效推理有直接指导意义。HaloTok的局限在于依赖物体位置预测头的准确性，且合成基准到真实场景的迁移仍需更多验证。",
+    "technical_value": "中高。提供可落地的token剪枝方法，兼顾效率与精度，且分析结论对理解VLM视觉表征有独立价值。",
+    "impact": "对视频VLM的部署成本与训练效率有实际意义，可能推动物体中心token选择成为视频理解的标准预处理步骤。",
+    "keywords": [
+      "视频VQA",
+      "token剪枝",
+      "物体中心推理",
+      "视觉编码器",
+      "VLM效率"
+    ]
+  },
+  {
+    "id": "d4103f7195cb8ee4",
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders. We challenge this paradigm with MINDI, a representation-learning framework that explicitly incorporates category-agnostic instance discrimination into visual foundation models while preserving their semantic capabilities. By jointly optimizing instance discrimination and semantic knowledge distillation, MINDI learns complementary representations within a single backbone. Extensive experiments across six diverse benchmarks (COCO, PASCAL VOC, Cityscapes, ADE20K, LVIS, and iSAID) demonstrate improved instance separability and successful transfer to unseen categories and visual domains, while retaining competitive semantic quality. MINDI-L/16 substantially improves instance ARI over the original DINOv3-L/16 by 20.7 points on LVIS novel, whose vocabulary comprises 1,124 categories, all unseen during MINDI supervision. Crucially, the resulting frozen features support effective instance segmentation through a non-parametric procedure, without a learned downstream decoder or gradient-based adaptation. This direct usability underscores the value of learning instance-discriminative structure within the backbone itself. Code will be made publicly available.",
+    "published_at": "2026-12-03T18:59:00Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.06304v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.1,
+    "ai_score": 7.2,
+    "facts": "论文提出MINDI表示学习框架，在视觉基础模型中联合优化类别无关的实例判别与语义知识蒸馏，在COCO、PASCAL VOC、Cityscapes、ADE20K、LVIS、iSAID六个基准上提升实例可分性并保持语义质量。MINDI-L/16在LVIS novel上实例ARI较DINOv3-L/16提升20.7点，冻结特征无需学习解码器即可支持实例分割。",
+    "analysis": "该工作针对冻结骨干特征缺乏实例级判别力的痛点，将实例结构内化到预训练阶段，减少对任务特定解码器的依赖。其意义在于'冻结特征直接可用'，但实例分割的非参数流程在复杂场景下的上限仍需检验。",
+    "technical_value": "高。为视觉基础模型补充实例维度提供了可复用的训练配方，且迁移到未见类别表现突出。",
+    "impact": "可能影响分割、检测与开放词汇视觉系统的下游设计，降低对重型解码器的依赖。",
+    "keywords": [
+      "实例分割",
+      "视觉基础模型",
+      "表示学习",
+      "知识蒸馏",
+      "DINOv3",
+      "开放词汇"
+    ]
+  },
+  {
+    "id": "ceb4ca4293aea3e1",
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we introduce WDDQ, a computationally efficient training recipe for a world model for Minecraft. In particular, we develop an autoencoder with a highly compressed latent space, a high-fidelity causal diffusion decoder, and a world model architecture combining an efficient masked predictor with a diffusion model that generates latent frames conditional on predictor outputs. Using this recipe, we train a world model that outperforms existing open-source models while training from scratch using less than 50 GPU hours. Unlike prior work, we accomplish this without distilling pretrained visual encoders, overfitting on specific scenes, or leveraging privileged information about 3D positions or geometry",
+    "published_at": "2026-12-03T18:59:23Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.06312v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.0,
+    "ai_score": 7.0,
+    "facts": "论文提出WDDQ，一种面向Minecraft世界模型的高效训练配方，包含高压缩潜空间自编码器、高保真因果扩散解码器，以及结合掩码预测器与扩散模型的世界模型架构。从零训练不到50 GPU小时，性能超过现有开源模型，且未蒸馏预训练视觉编码器、未过拟合特定场景、未使用3D位置或几何特权信息。",
+    "analysis": "将视频扩散世界模型的训练成本压到50 GPU小时以内，显著降低开源研究门槛。其技术路线强调压缩潜空间与因果解码的配合，但Minecraft单一环境到通用动态环境的泛化仍是开放问题。",
+    "technical_value": "高。低成本从零训练世界模型的配方具有较强可复现性和扩散价值。",
+    "impact": "可能加速世界模型在游戏、仿真与具身智能中的开源研究。",
+    "keywords": [
+      "世界模型",
+      "视频扩散",
+      "Minecraft",
+      "高效训练",
+      "自编码器"
+    ]
+  },
+  {
+    "id": "591eab1fbc7b99a6",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "summary": "",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4",
+        "type": "official"
+      }
+    ],
+    "pre_score": 4.9,
+    "ai_score": 6.8,
+    "facts": "Hugging Face博客发布Qwen 4，定位为端侧前沿智能。",
+    "analysis": "端侧前沿模型是2026年竞争焦点，Qwen系列开源影响力大，Qwen 4若在端侧保持较强推理能力，将直接影响本地智能体与隐私敏感应用，具体规格需看模型卡。",
+    "technical_value": "中高。端侧能力提升决定本地AI应用形态。",
+    "impact": "对消费级设备AI与开源模型生态有显著影响。",
+    "keywords": [
+      "Qwen 4",
+      "端侧AI",
+      "开源模型",
+      "设备智能"
+    ]
+  }
+]

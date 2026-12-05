@@ -1224,5 +1224,17 @@
       "https://arxiv.org/abs/2612.04338v1",
       "https://spatialdarwin.github.io"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "name_zh": "智能体式几何感知",
+    "name_en": "Agentic Geometric Perception",
+    "score": 8.5,
+    "maturity": "Emerging",
+    "explanation": "让智能体在测试时针对每个输入动态编写并执行几何推理程序，组合现有方法作为工具，而非依赖预先设计的固定推理流程。",
+    "why_now": "编码智能体工具使用能力成熟，使'搜索推理流程本身'在几何感知任务上首次可行，并在多项基准上显著超越专用方法。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.06322v1"
+    ]
   }
 ]
