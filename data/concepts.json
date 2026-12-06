@@ -1236,5 +1236,17 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.06322v1"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "name_zh": "智能体式几何感知",
+    "name_en": "Agentic Geometric Perception",
+    "score": 8.0,
+    "maturity": "Emerging",
+    "explanation": "一种将几何感知的推理流程本身作为搜索空间的新范式：由编码智能体在测试时根据输入样本动态编写并执行程序，编排现有几何方法作为工具，而非遵循预先设计的固定流程。",
+    "why_now": "通用编码智能体能力提升与测试时计算扩展成熟，使得样本级程序合成在精度上开始超越专用几何pipeline，同时开源工具链降低了编排成本。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.06322v1"
+    ]
   }
 ]
