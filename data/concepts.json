@@ -1248,5 +1248,18 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.06322v1"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "name_zh": "预算受限的智能体证明优化",
+    "name_en": "Budget-Capped Agentic Proof Optimization",
+    "score": 6,
+    "maturity": "Emerging",
+    "explanation": "指在明确的货币或 token 预算约束下，使用多智能体与确定性规则搜索协同优化形式化证明（如 Lean 4），在保持命题不变的前提下缩短证明长度与精化成本。核心要素包括缓存感知的增量对话设计、无模型规则搜索预筛、以及按语料类别专用化的智能体分工。",
+    "why_now": "大模型智能体已能处理形式化证明改写，但成本成为规模化瓶颈；缓存定价机制与规则搜索的免费增益使预算约束下的优化首次具备工程可行性，且形式化竞赛提供了可比的排行榜验证。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.07926v1",
+      "https://github.com/Xinyu-XC/underpar"
+    ]
   }
 ]

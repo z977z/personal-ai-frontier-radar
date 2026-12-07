@@ -1,0 +1,132 @@
+[
+  {
+    "id": "f4c88663e14e2ea6",
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on three ideas. First, the delta conversation: within a cached conversation, later turns append only new information. Across two successive runs on the same 47 problems, the run with delta conversations used 24% more input tokens per call at about 10% lower mean input cost. Uncached input billed at the standard rate fell from 5,793 to 175 tokens per call. Second, a rule-based search that calls no model: eight families of text edits, each kept only if Lean accepts it and the score rises, lift the mean score of 47 problems from 33.2 to 39.8 before the first model call. Third, we use category-specialized agents across six corpora (Strata, PhysLib, CSLib, ArkLib, LeanPool and PutnamBench). On 18 benchmark problems, four recipe variants differed by at most 1.7 points in overall mean score and by up to 10.8 points in the three-problem category means. Our final submission includes 47 proofs from the reported run and 13 from earlier runs. Each was generated from its original benchmark proof under a USD 3 model budget. Together they achieved a combined leaderboard score of 84.71% (length reduction 74.04%, heartbeat reduction 80.08%, zero-shot 100%). Code: https://github.com/Xinyu-XC/underpar.",
+    "published_at": "2026-12-04T18:31:24Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.07926v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 7,
+    "facts": "UnderPar 是 Lean Refactor Arena 闭源赛道的参赛作品，在 OpenRouter 标价下以每题 3 美元模型预算缩短 Lean 4 证明并降低精化成本，同时保持命题不变。三个使用 Claude Opus 5.5 的智能体提出补丁，补丁须在所有列出的工具链上编译并通过本地评分。三项核心机制：delta 对话（同一缓存对话中后续轮次仅追加新信息；同一 47 题两次运行对比，delta 运行每次调用输入 token 多 24%，但平均输入成本低约 10%，未缓存输入计费从每次调用 5,793 token 降至 175 token）；不调用模型的规则搜索（八类文本编辑，仅当 Lean 接受且分数上升才保留，在首次模型调用前将 47 题平均分从 33.2 提升至 39.8）；跨六个语料库（Strata、PhysLib、CSLib、ArkLib、LeanPool、PutnamBench）的类别专用智能体。18 个基准题上四种配方变体总体均分差异至多 1.7 分，三类题类别均值差异至多 10.8 分。最终提交含 47 个证明（本次运行）与 13 个（早期运行），合计排行榜得分 84.71%（长度缩减 74.04%，心跳缩减 80.08%，零样本 100%）。代码：https://github.com/Xinyu-XC/underpar。",
+    "analysis": "该工作把成本约束作为一等设计目标，将形式化证明优化问题转化为预算受限的智能体搜索问题。delta 对话的发现值得注意：token 数量增加但计费成本下降，说明缓存定价结构改变了提示工程的最优策略，即从压缩上下文转向增量追加。规则搜索在模型调用前提供约 6.6 分的免费增益，表明形式化领域存在大量可由确定性编辑捕获的低垂果实，模型应聚焦于规则无法覆盖的剩余空间。类别专用智能体在总体均分上差异有限但类别间波动显著，暗示配方选择对特定语料敏感，泛化性仍需更多证据。",
+    "technical_value": "提出可复用的预算受限智能体框架，将缓存感知的对话设计、无模型规则搜索与类别专用智能体组合；在 Lean 4 形式化证明优化这一高门槛任务上给出可复现的工程配方与开源代码，对形式化数学与代码优化类智能体系统有直接参考价值。",
+    "impact": "对形式化验证与定理证明自动化社区有中等影响，展示了低成本智能体在专业领域达到高排行榜分数的可行性；其成本-质量权衡方法可迁移至其他高 token 消耗的智能体任务。",
+    "keywords": [
+      "Lean 4",
+      "智能体框架",
+      "预算约束",
+      "证明优化",
+      "delta 对话",
+      "规则搜索",
+      "形式化数学"
+    ]
+  },
+  {
+    "id": "5b843a04d5490f12",
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse failure modes during training, we construct a composite-task dataset in the RoboCasa simulation framework with denser object layouts and richer contact dynamics; however, these composite tasks lack expert trajectories. To enable training on this unannotated dataset, we propose Assisted On-Policy Self-Improvement (AOPSI), an iterative pipeline that collects successful rollouts without querying a human expert or a teacher model. In each round, we roll out the latest policy on the composite training tasks. For failed attempts, we use a predicate-language scene graph (SG) which encodes spatial relations and object states to diagnose the semantic failure and trigger an assistive action, after which the policy reattempts the task. Successful rollouts are appended to the training pool, increasing the diversity and exposing the model to states and physical interactions induced by its own execution. Under the same training budget as continued training on RoboCasa data, AOPSI improves success by 3.2 points on RoboCasa and 15.6 points on the first composite task, more than doubles full-composition success, and raises future-prediction PSNR by up to 3.56\\,dB. We will release all code, data, and model checkpoints.",
+    "published_at": "2026-12-04T18:59:39Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.07980v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 6,
+    "facts": "论文提出 AOPSI（Assisted On-Policy Self-Improvement），针对世界动作模型（WAM）在闭环执行中的动作暴露偏差问题。在 RoboCasa 仿真中构建更密集物体布局与更丰富接触动力学的复合任务数据集，但该数据集缺少专家轨迹。AOPSI 迭代流程：在复合任务上滚动最新策略；对失败尝试使用谓词语言场景图（SG）编码空间关系与物体状态以诊断语义失败并触发辅助动作，随后策略重试；成功轨迹加入训练池。在与 RoboCasa 数据继续训练相同的训练预算下，AOPSI 在 RoboCasa 上成功率提升 3.2 点，在首个复合任务上提升 15.6 点，全组合成功率提升超过一倍，未来预测 PSNR 最高提升 3.56 dB。作者将发布代码、数据与模型检查点。",
+    "analysis": "该方法的核心洞察是用场景图诊断替代人类专家或教师模型，将失败归因转化为可执行的辅助动作，从而在无标注复合任务上实现自提升。这缓解了机器人学习中专家演示昂贵且多样性不足的瓶颈。提升幅度在复合任务上显著大于原始 RoboCasa，说明方法主要收益来自分布外状态覆盖。局限在于依赖谓词语言场景图的表达能力与仿真环境，真实世界迁移未验证。",
+    "technical_value": "提出无需专家或教师模型的在策略自提升流水线，将语义失败诊断与辅助动作结合；对世界动作模型的暴露偏差问题给出可复现的训练方案，并承诺开源代码与检查点。",
+    "impact": "对机器人学习与具身智能社区有较高价值，提供低成本扩展训练分布的方法；若真实世界可迁移，将影响机器人策略训练范式。",
+    "keywords": [
+      "世界动作模型",
+      "在策略自提升",
+      "机器人学习",
+      "场景图",
+      "暴露偏差",
+      "RoboCasa"
+    ]
+  },
+  {
+    "id": "591eab1fbc7b99a6",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "summary": "",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4",
+        "type": "official"
+      }
+    ],
+    "pre_score": 4.9,
+    "ai_score": 6,
+    "facts": "Hugging Face 发布博客《Welcome Qwen 4: Cutting-edge intelligence on-device》，URL 为 https://huggingface.co/blog/qwen4，发布日期 2026-12-04。输入未提供摘要内容。",
+    "analysis": "标题表明 Qwen 系列发布第四代，主打端侧前沿智能。若属实，这是开放模型在端侧能力上的重要节点，可能涉及量化、小参数规模与推理效率优化。缺少摘要，无法确认模型规模、许可证、基准成绩与端侧部署形态，需查阅原文。",
+    "technical_value": "潜在价值在于端侧可部署的前沿能力模型，影响本地推理与隐私敏感场景的技术选型；具体参数与基准待原文确认。",
+    "impact": "对开放模型生态与端侧 AI 部署有较高关注度，但需以原文数据验证其能力主张。",
+    "keywords": [
+      "Qwen",
+      "端侧 AI",
+      "开放模型",
+      "设备端推理"
+    ]
+  },
+  {
+    "id": "635461fa70b7c9c9",
+    "title": "Evaluating agents entirely on the Hub",
+    "summary": "",
+    "published_at": "Sat, 28 Nov 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 5,
+    "facts": "Hugging Face 发布博客《Evaluating agents entirely on the Hub》，URL 为 https://huggingface.co/blog/agent-evals-on-the-hub，发布日期 2026-11-28。输入未提供摘要内容。",
+    "analysis": "标题表明 Hugging Face 正将智能体评测能力整合进 Hub 平台，可能涉及评测数据集、运行环境与结果追踪的一体化。由于缺少摘要，具体机制、支持的评测基准与开放范围无法确认，需查阅原文。若属实，平台级评测将降低智能体评测的工程门槛并提升结果可比性。",
+    "technical_value": "潜在价值在于标准化智能体评测的托管与复现流程，减少自建评测基础设施的重复工作；具体技术细节待原文确认。",
+    "impact": "若落地，可能推动智能体评测从分散脚本走向平台化，影响开源智能体生态的基准可比性。",
+    "keywords": [
+      "智能体评测",
+      "Hugging Face Hub",
+      "评测平台",
+      "基准测试"
+    ]
+  },
+  {
+    "id": "e23c99f829d6a515",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "",
+    "published_at": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 5,
+    "facts": "Hugging Face 发布博客《Ash: a leading Physical AI model built for the edge》，URL 为 https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model，发布日期 2026-12-04，来源标注为官方。输入未提供摘要内容。",
+    "analysis": "标题指向面向边缘部署的紧凑型物理 AI（机器人）模型，作者方为 Multiverse Computing。边缘物理 AI 的核心张力在于模型容量与实时推理、功耗预算之间的平衡。缺少摘要，无法确认模型规模、训练数据、任务范围与基准成绩，需查阅原文验证其“leading”主张。",
+    "technical_value": "潜在价值在于紧凑机器人模型在边缘设备上的部署可行性；具体架构与性能数据待原文确认。",
+    "impact": "若性能主张成立，将影响边缘机器人基础模型的选型格局，但需独立基准验证。",
+    "keywords": [
+      "物理 AI",
+      "边缘计算",
+      "机器人模型",
+      "紧凑模型"
+    ]
+  }
+]
