@@ -1261,5 +1261,18 @@
       "https://arxiv.org/abs/2612.07926v1",
       "https://github.com/Xinyu-XC/underpar"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "name_zh": "规则接地智能体",
+    "name_en": "Rule-Grounded Agent",
+    "score": 8.0,
+    "maturity": "Emerging",
+    "explanation": "一种将大语言模型与可执行规则知识图谱结合的架构：LLM 只负责事实抽取与图导航，编码/决策由确定性执行器完成并强制校验规则，从而在强合规约束领域实现可审计、可解释的自动化。",
+    "why_now": "MedNav 在真实临床数据上证明该架构可显著提升准确率并实现零规则违规，且无需微调即可适配任意 LLM；同时 text-to-SQL 评测偏差研究也指向同一问题——模型需要被约束在检索/规则证据内，而非依赖先验记忆。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.11687v1",
+      "https://arxiv.org/abs/2612.11688v1"
+    ]
   }
 ]
