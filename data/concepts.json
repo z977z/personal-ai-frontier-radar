@@ -1274,5 +1274,17 @@
       "https://arxiv.org/abs/2612.11687v1",
       "https://arxiv.org/abs/2612.11688v1"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "name_zh": "结果锚定的代理行为评估",
+    "name_en": "Outcome-Grounded Agent Behavior Evaluation",
+    "score": 7,
+    "maturity": "Emerging",
+    "explanation": "用理论驱动评分量表对AI代理的对话行为打分，并以真实决策结果（成交、捐赠等）验证评分是否具备预测效度，而非仅依赖与人类评分者的一致性。",
+    "why_now": "代理 increasingly 作为社会行动者参与说服与谈判，监管与产品需要可验证的行为-结果关联度量；LLM评审成本下降使规模化过程评估可行。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.13673v1"
+    ]
   }
 ]
