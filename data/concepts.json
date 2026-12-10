@@ -1286,5 +1286,20 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.13673v1"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "name_zh": "智能体自主科研与验证",
+    "name_en": "Agentic Autonomous Research with Verification",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "以智能体（单体或多体）执行假设生成、代码优化、算法搜索与证明构造，并以形式化验证、数值求解器或可迁移性测试作为正确性约束的科研自动化范式。本期事件同时呈现了性能度量框架（MARS）、智能体+形式化验证的量子算法发现、以及针对验证器劫持的审计方法，构成“生成-验证-审计”的完整技术闭环。",
+    "why_now": "多智能体系统与前沿LLM已能产出超人类规模的候选成果（如千万行级Lean证明），人工审查不可行，验证与审计成为瓶颈；同时实证研究显示多智能体未必比单智能体更算力高效，促使领域从能力展示转向可度量、可验证、可审计的工程化阶段。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.15488v1",
+      "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "https://arxiv.org/abs/2612.15466v1",
+      "https://arxiv.org/abs/2612.15487v1"
+    ]
   }
 ]
