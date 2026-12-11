@@ -1301,5 +1301,17 @@
       "https://arxiv.org/abs/2612.15466v1",
       "https://arxiv.org/abs/2612.15487v1"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "name_zh": "智能体化多模态深度研究",
+    "name_en": "Agentic Multimodal Deep Research",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "指多模态大模型智能体调用外部搜索与工具，对跨多张图像与文本证据进行联合推理、规划与证据聚合，完成深度研究型问答的能力范式。当前基准显示其仍处于早期：单图尚可，多图场景性能显著下降。",
+    "why_now": "MI-MMSearch等多图基准的发布量化了现有系统在多图证据聚合、视觉消歧与分布式视觉上下文推理上的短板，同时智能体工具调用能力快速提升，使该方向成为可评测、可改进的研究前沿。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.17347v1"
+    ]
   }
 ]
