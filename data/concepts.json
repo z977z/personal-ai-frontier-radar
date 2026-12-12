@@ -1313,5 +1313,20 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.17347v1"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "name_zh": "智能体化多模态深度研究",
+    "name_en": "Agentic Multimodal Deep Research",
+    "score": 7.0,
+    "maturity": "Emerging",
+    "explanation": "指多模态大模型智能体调用外部搜索与工具，对跨多张图片与文本证据进行联合推理、规划与验证的研究范式。MI-MMSearch基准显示当前系统在多图证据聚合上性能显著下降，PhysHow与视频运动编辑工作则展示了智能体在物理仿真与轨迹级视频编辑中的闭环能力。",
+    "why_now": "多模态智能体已具备调用搜索工具的能力，但评测仍以单图+文本检索为主，跨图grounding与多模态工具使用成为新瓶颈；同时AI研究自动化与物理程序知识落地需求上升，推动该方向从概念走向可测量。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.17347v1",
+      "https://arxiv.org/abs/2612.17324v1",
+      "https://arxiv.org/abs/2612.17336v1",
+      "https://arxiv.org/abs/2612.17333v1"
+    ]
   }
 ]

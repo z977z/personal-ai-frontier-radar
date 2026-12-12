@@ -1,0 +1,132 @@
+[
+  {
+    "id": "682101de60451966",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-centric, using images primarily as retrieval cues rather than integral components of reasoning. This setup fails to capture challenges such as cross-image evidence aggregation, visual disambiguation, and reasoning over distributed visual context. To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. Our tasks require joint reasoning over interconnected visual and textual evidence distributed across multiple images and external knowledge sources, preventing reliance on single-image or text-only shortcuts. The evaluations of state-of-the-art multimodal search agents on our benchmark reveals significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use. These findings highlight the need for deeper integration of visual evidence in future MLLM-based research agents.",
+    "published_at": "2026-12-10T18:59:59Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.17347v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.6,
+    "ai_score": 7.2,
+    "facts": "论文提出MI-MMSearch基准，包含339个问题，覆盖1图、2图、3图三种设置，要求对跨多张图片和外部知识源的视觉与文本证据进行联合推理。对当前最先进多模态搜索智能体的评测显示，随着图片数量增加，性能显著下降，暴露出跨图 grounding、规划与多模态工具使用方面的失败。",
+    "analysis": "该工作把多模态深度研究系统的评测从单图+文本检索推进到多图证据聚合，填补了现有基准在视觉消歧和分布式视觉上下文推理上的空白。性能随图片数下降的结论说明当前MLLM智能体的视觉证据整合能力仍是瓶颈，而非检索能力本身。",
+    "technical_value": "提供了可量化的多图多模态搜索评测协议，可作为多模态RAG与智能体规划研究的标准化测试集，推动跨图 grounding 与多模态工具调用方向的方法改进。",
+    "impact": "对多模态搜索智能体、深度研究系统与多模态RAG的研发方向有直接指导意义，可能促使社区从文本中心的数据生成管线转向视觉证据深度整合。",
+    "keywords": [
+      "多模态搜索",
+      "多图推理",
+      "基准评测",
+      "MLLM智能体",
+      "跨图grounding"
+    ]
+  },
+  {
+    "id": "3b7dc6d68697cf67",
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark consists of 29 long-horizon, open-ended research tasks on large-scale architectures, realistic LLM training stacks and an 8-GPU node. Key to the realism and difficulty of the benchmark is \\emph{chain-of-environments}, where an agent carries its deliverable from one task into the next, an evaluation setup that mirrors the full R\\&D cycle of frontier models. For instance, in the ``full-loop'' setting, we take 5 of the 29 tasks, on pre-training, mid-training, SFT, RL and RLHF, and evaluate an agent in building an LLM from scratch. We complement each open-ended task with a frontier bar: a level of performance, set by human experts, that an agent must reach to solve the task. We find our benchmark extremely difficult for current models: across 8 frontier models, the best can reach the bar at a rate of 3.4\\% (pass@1). Overall, our benchmark suggests a meaningful gap between current AI capabilities and full RSI.",
+    "published_at": "2026-12-10T18:59:30Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.17333v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.0,
+    "ai_score": 7.0,
+    "facts": "论文提出Mini-Frontier-Lab（MFL）基准，包含29个长周期开放式研究任务，覆盖大规模架构、真实LLM训练栈和8-GPU节点，采用chain-of-environments设置，智能体需将交付物从一个任务带入下一个任务。full-loop设置选取预训练、中期训练、SFT、RL和RLHF五个任务，评估智能体从零构建LLM。8个前沿模型中最优者仅达人类专家设定的frontier bar的3.4%（pass@1）。",
+    "analysis": "该基准将递归自我改进（RSI）从概念转化为可测量能力，通过链式环境和人类专家门槛模拟前沿模型完整研发循环。极低的通过率表明当前AI在长周期、开放式AI研究自动化上与人类专家存在显著差距。",
+    "technical_value": "提供了贴近真实研发流程的智能体评测框架，chain-of-environments设计可复用，frontier bar机制为开放式任务提供了可比较的通过标准。",
+    "impact": "为AI研究自动化与RSI能力评估建立基线，可能影响智能体训练、长周期任务规划与AI研发工具链的设计方向。",
+    "keywords": [
+      "递归自我改进",
+      "AI研究自动化",
+      "长周期任务",
+      "基准评测",
+      "LLM训练"
+    ]
+  },
+  {
+    "id": "cc7e1c837ba76f75",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written procedures into simulation environments where such details become physical experience. From a guide, a coding agent writes the scene, subgoals with safety constraints, and physical interaction rules, and revises them from simulation diagnostics until the environment passes a physical fail-to-pass check. The goal must stay unmet when the robot stays still, and a closed-loop expert must reach it in every sampled scene, so environments are verified without human inspection. PhysHow achieves over 90% physical validity and produces PhysHow-Studio, a collection of 500 environments. Frontier agentic policies achieve at most 28.9% success on the evaluation set, revealing their limited ability to handle the diverse physical tasks. Practice in PhysHow-Studio raises average success across two models on unseen tasks from 25.0% to 37.5%, while expert demonstrations improve a $π_{0.5}$ policy from 0% to 14.5% without human teleoperation. Surprisingly, PhysHow-derived experience also improves real-world robot execution without live human guidance: on tube insertion, two agentic models each succeed in all five trials, compared with three of five for a human-guided baseline, while more than halving mean trial duration. PhysHow paves a way for robots to turn written procedures into physical experience at scale.",
+    "published_at": "2026-12-10T18:58:45Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.17324v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.3,
+    "ai_score": 6.4,
+    "facts": "论文提出PhysHow，将书面操作流程落地到仿真环境：编码智能体根据指南编写场景、带安全约束的子目标与物理交互规则，并依据仿真诊断修订，直到环境通过物理fail-to-pass检查。PhysHow实现超过90%的物理有效性，产出含500个环境的PhysHow-Studio。前沿智能体策略在评测集上最高成功率28.9%；在PhysHow-Studio中练习使两个模型在未见任务上的平均成功率从25.0%提升至37.5%，专家演示使π0.5策略从0%提升至14.5%。在真实世界试管插入任务中，两个智能体模型各在五次试验中全部成功，而人类引导基线为五次中三次成功，且平均试验时长减半以上。",
+    "analysis": "该工作用仿真诊断替代人工检查，把无测试可依的物理流程转化为可验证环境，解决了物理程序知识缺乏“单元测试”的核心难题。仿真经验向真实机器人迁移的初步结果说明该路径具备现实价值。",
+    "technical_value": "fail-to-pass物理检查机制与自动环境生成管线具有较高复用价值，PhysHow-Studio可作为机器人策略训练的规模化环境来源。",
+    "impact": "对机器人学习、具身智能与AI for Science实验自动化有显著影响，可能推动物理程序知识的大规模仿真落地。",
+    "keywords": [
+      "物理程序知识",
+      "仿真环境",
+      "编码智能体",
+      "机器人策略",
+      "具身智能"
+    ]
+  },
+  {
+    "id": "7c06c865ca48f44b",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to misalign when that context is malicious, a risk for robustness and safety. Thinking collapse is thus practice-driven automatisation rather than a training fault.",
+    "published_at": "2026-12-10T18:57:36Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.17319v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.3,
+    "ai_score": 6.3,
+    "facts": "论文研究on-policy self-distillation（OPSD）中的thinking collapse现象：当特权上下文是模型生成的rollout（尤其是模型自身生成）时，推理缩短会转为崩溃。基于可用信息（V-information）框架分析发现，特权上下文越长且与答案越相关，学生推理缩短越多；OPSD可使推理自动化，模型从推理中获得的有用信息很少，导致任务难度上升时性能下降，且该现象可出现在训练域之外。论文还发现OPSD的新失败模式：学生继承教师对上下文的信任，当上下文恶意时更易被误导。",
+    "analysis": "该研究将thinking collapse解释为练习驱动的自动化而非训练故障，借用认知神经科学的受控/自动思维区分，为自蒸馏的推理退化提供了机制性解释。上下文信任继承的安全风险是此前未被记录的失败模式。",
+    "technical_value": "V-information分析框架为理解自蒸馏中的推理信息量提供了量化视角，对后训练方法设计与安全对齐有直接参考价值。",
+    "impact": "对推理模型后训练、自蒸馏方法选择与鲁棒性安全研究有重要影响，提示OPSD在难度泛化与对抗上下文下的风险。",
+    "keywords": [
+      "on-policy自蒸馏",
+      "thinking collapse",
+      "推理模型",
+      "V-information",
+      "安全对齐"
+    ]
+  },
+  {
+    "id": "45ea6f0f0c39a3a2",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven video motion editing. First, a coding agent measures the motion of the source video as point tracks with vision tools and writes code that turns these source tracks into target tracks for the prompt. We then use a track-conditioned video-to-video model to generate the edited video. The target tracks specify where each tracked point moves, so the model follows the edit instead of inferring it from text. The unchanged tracks preserve the rest of the scene. Finally, a fresh session of the agent reviews the result and, if the user approves, revises the tracks. Experiments on edits to actions, interactions, and physical events show that our method improves edit accuracy and preservation compared with open video editors and commercial video generation models. Project page: https://agentic-video-motion-editing.github.io/",
+    "published_at": "2026-12-10T18:59:33Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.17336v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.3,
+    "ai_score": 6.2,
+    "facts": "论文提出面向文本驱动视频运动编辑的智能体框架：编码智能体用视觉工具将源视频运动测量为点轨迹，并编写代码把源轨迹转换为目标轨迹；随后用轨迹条件视频到视频模型生成编辑视频；最后由智能体新会话审查结果并修订轨迹。实验表明在动作、交互和物理事件编辑上，编辑准确性与保持性优于开放视频编辑器和商业视频生成模型。",
+    "analysis": "该方法将运动编辑从文本推断转为显式轨迹条件控制，用编码智能体桥接测量与生成，解决了现有编辑器难以改变“发生了什么”而非“看起来如何”的问题。智能体审查环节形成闭环，提升编辑可控性。",
+    "technical_value": "点轨迹作为中间表示提供了可解释、可编辑的运动控制接口，轨迹条件生成与智能体闭环审查的组合具有可复用性。",
+    "impact": "对视频编辑与生成领域有直接影响，可能推动轨迹级可控视频生成成为新范式，利好影视与内容创作工具。",
+    "keywords": [
+      "视频运动编辑",
+      "点轨迹",
+      "智能体",
+      "轨迹条件生成",
+      "视频到视频"
+    ]
+  }
+]
