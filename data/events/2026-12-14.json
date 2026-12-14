@@ -1,0 +1,137 @@
+[
+  {
+    "id": "41a1b31b35234944",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+    "published_at": "2026-12-11T18:59:41Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.19034v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.9,
+    "ai_score": 8,
+    "facts": "论文提出PLAMI框架，将冻结的视觉-语言-动作（VLA）策略与通用智能体结合：智能体负责规划、监控和干预，把子任务委托给VLA策略，并构建结构化执行报告与紧凑视觉摘要来评估进度、诊断失败；失败时决定重试策略或直接控制做定向修正。所有决策仅依赖机器人可获取信息，不使用特权环境状态或任务成功信号。在RoboCasa365、RoboVoLo和真实UR5机器人上评估，RoboCasa365任务成功率提升16.7个百分点，推理成本相比使用基础观测与控制工具的智能体降低3.6倍。",
+    "analysis": "该工作针对VLA长程推理与失败恢复弱、通用智能体直接控制开销大的互补短板，提出分层接口设计，把昂贵推理限制在监控与干预环节。其关键贡献在于不依赖特权信号的自评估闭环，使方法更贴近真实部署条件。消融显示执行反馈对监控与选择性干预有收益，说明反馈结构设计是性能来源之一。",
+    "technical_value": "高。提供可复用的“冻结策略+智能体监督”架构范式，结构化执行报告与视觉摘要可作为机器人智能体的通用反馈接口；成本与成功率同时改善，具备工程落地参考价值。",
+    "impact": "对长程机器人操作与具身智能体系统设计有直接影响，可能推动VLA与通用智能体的混合架构成为主流方案，并降低长程任务的推理成本。",
+    "keywords": [
+      "VLA",
+      "机器人智能体",
+      "长程操作",
+      "失败恢复",
+      "选择性干预",
+      "执行反馈"
+    ]
+  },
+  {
+    "id": "a7d3a1aeb40b4c06",
+    "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+    "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$τ$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents. We evaluate user and provider utility in both symmetric (the same model represents users and providers) and asymmetric (different models represent the two sides) settings, studying how model choice, resource availability, and coordination affect the resulting Pareto trade-offs. Our results show that high booking rates do not necessarily translate into good outcomes for both sides. Even strong models leave substantial room to improve joint outcomes, revealing limitations that evaluations focused on task completion alone do not capture.",
+    "published_at": "2026-12-11T18:58:44Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.19026v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 7,
+    "facts": "论文提出A$τ$A基准，用于评估智能体经济中的多智能体交互：用户与提供方均通过自主智能体参与市场。评估对称（同一模型代表双方）与非对称（不同模型代表双方）设置下的用户与提供方效用，研究模型选择、资源可用性与协调对帕累托权衡的影响。结果显示高预订率不一定带来双方良好结果，即使强模型在联合结果上仍有较大改进空间。",
+    "analysis": "现有基准多评估单用户孤立交互下的任务完成，该工作把评估重心转向多方竞争目标下的联合效用，揭示任务完成率与市场整体福利的脱节。对称/非对称设置有助于分析模型能力差异对议价与协调的影响，但摘要未给出具体数值结果。",
+    "technical_value": "中高。为智能体市场、自动议价与多智能体协调提供可量化评估框架，帕累托权衡视角可指导智能体经济系统的机制设计。",
+    "impact": "对智能体商业化部署与市场机制评估有参考意义，提示仅以任务完成率衡量智能体能力存在盲区。",
+    "keywords": [
+      "多智能体",
+      "智能体经济",
+      "基准测试",
+      "帕累托权衡",
+      "市场交互",
+      "效用评估"
+    ]
+  },
+  {
+    "id": "46644cd339a5176c",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph. The system uses an evolutionary loop in which memory candidates are modified, evaluated by the model itself on validation data, and selected only when there is empirical evidence that the change improves performance. In this way, the structure and content of memory themselves become objects of search and optimization. Across medical, chemical, and legal benchmarks, HarnessKG improves accuracy over prompting the frozen model without memory. It achieves the highest observed accuracy on each benchmark among the retrieval methods evaluated and the highest average accuracy among the harness optimization methods evaluated under a shared protocol. The selected knowledge hypergraphs also improve a second frozen model's average accuracy when transferred unchanged. These findings show that task knowledge acquired through experience can be inspected and reused across models.",
+    "published_at": "2026-12-11T18:56:09Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.19018v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 7,
+    "facts": "论文提出HarnessKG，通过演化外部记忆提升LLM性能，记忆结构为知识超图。系统采用演化循环：修改记忆候选、由模型自身在验证数据上评估、仅在经验证据表明改进时保留。在医学、化学、法律基准上，HarnessKG相比无记忆的冻结模型提示提升准确率，在评估的检索方法中取得各基准最高观测准确率，在共享协议下的harness优化方法中取得最高平均准确率；所选知识超图原样迁移到第二个冻结模型时也提升其平均准确率。",
+    "analysis": "该工作把上下文工程中的记忆结构与内容本身作为搜索优化对象，用模型自评估加验证数据筛选形成闭环，减少人工设计harness的依赖。跨模型迁移结果说明获得的任务知识具有一定可复用性，但摘要未披露具体准确率数值与计算开销。",
+    "technical_value": "高。超图记忆+演化搜索的组合为LLM上下文工程提供可审计、可迁移的外部记忆方案，适用于专业领域知识密集型任务。",
+    "impact": "可能推动上下文工程从手工提示设计转向可演化、可验证的记忆优化，对专业领域LLM系统构建有实践价值。",
+    "keywords": [
+      "上下文工程",
+      "超图记忆",
+      "演化优化",
+      "外部记忆",
+      "LLM",
+      "知识迁移"
+    ]
+  },
+  {
+    "id": "d38866a12abc06ec",
+    "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+    "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data. It then revises its search from categorical MD outcomes, which indicate whether each result is above, near, or below a set target. We ran two independent campaigns, each with four thermal-conductivity targets from 0.45 to 0.60 W/(m K) and a budget of 80 MD evaluations. The agent cleared all four targets with 27 and 30 evaluations, respectively. In the first campaign, it explored aramids in all three rounds, and 12 of its 27 candidates were at or above 0.45 W/(m K), whereas none of 30 randomly selected polymers was. In the second, it explored para-aramids for three rounds without clearing 0.50 W/(m K), then switched to rigid-rod polyimides and cleared the remaining targets in one round. As a control for this switch, we continued down the GNN ranking of the para-aramid family without the agent. None of the 26 further candidates cleared the 0.55 W/(m K) target. Because the harness recorded each query, batch, and rationale before MD, the record shows how the ag",
+    "published_at": "2026-12-11T18:57:36Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.19022v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.3,
+    "ai_score": 7,
+    "facts": "论文提出PolyCoSci，一个用于聚合物发现的循环式智能体harness：LLM智能体每轮从先前结果出发，定义候选聚合物家族的子结构查询，选择由在分子动力学数据上训练的图神经网络排序的一批聚合物，并根据分类MD结果（高于、接近或低于目标）修正搜索。两轮独立实验各设四个热导率目标（0.45至0.60 W/(m K)），预算80次MD评估；智能体分别用27次和30次评估清除全部四个目标。第一轮全程探索芳纶，27个候选中12个达到或超过0.45 W/(m K)，而随机选取的30个聚合物无一达到；第二轮探索对位芳纶三轮未清除0.50 W/(m K)，随后转向刚性棒状聚酰亚胺一轮清除剩余目标；对照实验沿对位芳纶GNN排序继续，26个候选无一清除0.55 W/(m K)目标。harness在MD前记录每次查询、批次与理由。",
+    "analysis": "该工作展示LLM智能体在科学发现闭环中承担假设生成与搜索策略调整角色，GNN与MD作为评估器，分类反馈降低了对精确数值的依赖。智能体在陷入局部家族时主动切换化学家族，对照实验支持该切换的价值。摘要未给出完整统计显著性与跨目标泛化细节。",
+    "technical_value": "高。循环式智能体harness+子结构查询+GNN排序+分类MD反馈的组合可迁移到其他材料发现任务，记录查询与理由提升了过程可审计性。",
+    "impact": "对AI驱动材料发现与自主实验设计有直接参考价值，展示智能体在有限评估预算下提升搜索效率的潜力。",
+    "keywords": [
+      "聚合物发现",
+      "智能体harness",
+      "分子动力学",
+      "图神经网络",
+      "热导率",
+      "材料发现"
+    ]
+  },
+  {
+    "id": "1acc0a2ea813279e",
+    "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+    "summary": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended exploration of language models, we develop a suite of problem-solving tasks within equational theories---sets of equational axioms that define an algebraic structure. This area of math is particularly useful for model evaluation due to the ease of instantiating diverse, self-contained theories that are rarely described in literature, as well as the possibility of using automated reasoning tools to generate problems within these theories which remain difficult for frontier language models. Our experimental tasks evaluate two desiderata of successful explorations: future utility and idea diversity. As a proxy for future utility, we measure the improvement in problem-solving performance when models are provided with an exploration document. We observe clear but uneven benefits from exploration across models and theories, some of which reveal differences in model behavior during the open-ended exploration task.To measure idea diversity, we implement an automated reasoning query tool which enables unambiguous comparison of research ideas across different explorations. We observe a shared core and long tail of useful ideas across models. As language models advance in solving research math problems, studying their behavior during open-ended exploration will become increasingly important for comprehensive understanding of their research capabilities.",
+    "published_at": "2026-12-11T18:56:07Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.19017v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.6,
+    "ai_score": 6,
+    "facts": "论文研究语言模型开放式数学探索能力，在等式理论（定义代数结构的等式公理集）中构建问题求解任务套件，利用自动推理工具生成对前沿模型仍困难的问题。实验评估两个维度：未来效用（提供探索文档后问题求解性能的提升）与想法多样性（用自动推理查询工具对研究想法做无歧义比较）。观察到探索带来的收益明显但不均衡，不同模型与理论间存在差异；不同探索间存在共享核心与长尾的有用想法。",
+    "analysis": "该工作把数学AI评估从解题扩展到理论构建与提问，方法上借助等式理论可自动实例化、自动推理可验证的特点，缓解了开放式探索难以量化的问题。未来效用与多样性两个代理指标设计合理，但摘要未给出具体模型与数值结果。",
+    "technical_value": "中高。为评估模型研究性探索能力提供可复现任务套件与自动化度量工具，对数学AI与科学发现智能体评估有方法学贡献。",
+    "impact": "有助于更全面理解语言模型的研究能力边界，推动评估从解题准确率转向探索质量与想法多样性。",
+    "keywords": [
+      "数学探索",
+      "等式理论",
+      "自动推理",
+      "想法多样性",
+      "语言模型评估",
+      "研究能力"
+    ]
+  }
+]

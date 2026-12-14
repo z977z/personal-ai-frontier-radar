@@ -1342,5 +1342,19 @@
       "https://arxiv.org/abs/2612.17336v1",
       "https://arxiv.org/abs/2612.17324v1"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "name_zh": "智能体化上下文与记忆工程",
+    "name_en": "Agentic Context & Memory Engineering",
+    "score": 7,
+    "maturity": "Emerging",
+    "explanation": "指将LLM系统的外部记忆、上下文结构与检索机制作为可演化、可评估、可审计的对象进行系统化设计，而非依赖手工提示工程。输入事件中HarnessKG以知识超图演化记忆、recall-eval评估记忆检索、PLAMI以结构化执行报告作为智能体反馈接口，均体现该方向。",
+    "why_now": "多个事件同时指向记忆与上下文的结构化、可评估化：HarnessKG用验证数据驱动记忆演化并实现跨模型迁移，recall-eval提供记忆检索评估工具，PLAMI把执行反馈结构化用于监控与干预，说明该方向正从零散技巧走向可度量工程。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.19018v1",
+      "https://huggingface.co/blog/recall-eval",
+      "https://arxiv.org/abs/2612.19034v1"
+    ]
   }
 ]
