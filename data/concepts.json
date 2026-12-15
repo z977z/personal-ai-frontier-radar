@@ -1356,5 +1356,17 @@
       "https://huggingface.co/blog/recall-eval",
       "https://arxiv.org/abs/2612.19034v1"
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "name_zh": "自主模型改进",
+    "name_en": "Autonomous Model Improvement",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "指由多智能体系统在给定目标下自动完成训练实验设计、执行、验证和策略调整，使模型在连续迭代中持续改进，而非依赖人工逐轮调参。Zevo提供了自主性分级、基准框架和长程实验证据。",
+    "why_now": "Zevo在14次运行、3224 GPU小时中完成139次训练迭代，并在留出测试集上持续优于起始模型和人工训练参考，显示长程自主实验已具备可测量效果；同时验证集设计、算力治理和实验可审计性成为落地关键。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.22933v1"
+    ]
   }
 ]
