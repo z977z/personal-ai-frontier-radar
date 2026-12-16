@@ -1,0 +1,131 @@
+[
+  {
+    "id": "fc3a1fc24a53e75d",
+    "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+    "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs can hallucinate, obscure the link between evidence and recommendations, and make the reasoning behind generated text difficult to verify. To address these problems, we present CPGLM, a model-independent, agentic prototype for rapid clinical practice guideline drafting. CPGLM connects a search guided by population, intervention, comparator and outcomes (PICO) with a guideline generation pipeline that extracts structured trial evidence from the retrieved studies, derives GRADE-style outcome profiles, identifies minimally important difference (MID) and responder threshold context, constructs Evidence-to-Decision records, drafts recommendations, and performs quality review before rendering a guideline. The design separates deterministic clinical logic from language model tasks. Rules determine recommendation strength, outcome grouping, and traceability checks, whereas the language model supports extraction, narrative annotation, recommendation prose, and adversarial review. Across six tasks and eight model configurations, the benchmark reported mean check pass rates of 100% for evidence-to-recommendation consistency and 28.2% for MID use. A separate retrospective audit of 11 archived outputs found that all 16 numeric threshold records linked to decision records, but only five linked to a recommendation. No reference conclusion was available for comparing recommendation direction in those 11 outputs. These results demonstrate the feasibility of an auditable drafting workflow and",
+    "published_at": "2026-12-15T18:44:49Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.25099v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.3,
+    "ai_score": 6.3,
+    "facts": "CPGLM 是一个模型无关的智能体原型，用于快速起草临床实践指南。它连接 PICO 引导的检索与指南生成流水线：从检索研究中提取结构化试验证据、推导 GRADE 风格结局概况、识别最小重要差异（MID）与应答者阈值背景、构建证据到决策记录、起草推荐，并在渲染指南前进行质量审查。设计将确定性临床逻辑与语言模型任务分离：规则决定推荐强度、结局分组和可追溯性检查；语言模型支持提取、叙述注释、推荐文本和对抗性审查。在六项任务和八种模型配置的基准中，证据到推荐一致性平均检查通过率为 100%，MID 使用通过率为 28.2%。对 11 份存档输出的回顾性审计发现，所有 16 条与决策记录关联的数值阈值记录中，仅 5 条与推荐关联；这 11 份输出没有可用的参考结论来比较推荐方向。",
+    "analysis": "该工作针对临床指南起草中 LLM 黑箱生成难以验证的问题，提出将可审计的规则逻辑与 LLM 生成任务解耦的架构。100% 的证据-推荐一致性通过率说明结构化流水线在可追溯性上有效，但 28.2% 的 MID 使用通过率暴露了关键临床阈值信息在生成链路中的丢失问题，回顾性审计中仅 5/16 阈值记录关联到推荐进一步印证了这一点。由于缺少推荐方向的参考结论，当前评估尚不能证明推荐内容本身的临床正确性，只能说明流程可审计性。",
+    "technical_value": "提供了一种可复用的“确定性规则 + LLM 生成 + 对抗性审查”的智能体工作流范式，将 GRADE 风格证据分级、MID 阈值和证据到决策记录显式结构化，适合作为高风险领域可审计生成系统的参考架构。",
+    "impact": "对医疗 AI 辅助指南制定具有方法学意义，强调可追溯性优先于生成流畅性；但 MID 使用率低和推荐方向未验证表明距离临床可用仍有明显差距。",
+    "keywords": [
+      "临床实践指南",
+      "智能体工作流",
+      "GRADE",
+      "最小重要差异",
+      "可审计生成",
+      "证据到决策"
+    ]
+  },
+  {
+    "id": "d82917a96f8c0a26",
+    "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+    "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorization rather than generalizable competence. To separate transferable capability growth from single-task overfitting, we introduce RoboRSIBench, a benchmark and evaluation framework for embodied RSI. Built on continuous simulation environments, RoboRSIBench comprises 30 dynamic, time-critical, and mobile manipulation tasks across kitchen, biological laboratory, and supermarket domains, organized into a three-tier skill-dependency directed acyclic graph (DAG) with fine-grained physical verification. Under a two-stage Playground-Exam protocol, agents allocate a 6,000-control-step practice budget with graded reset feedback, freeze updated experience as versioned snapshots, and undergo isolated single-attempt evaluation. By contrasting Zero-Shot, Direct Practice, and DAG Transfer across two representative RSI agents -- EmbodiedEvo and RPent -- RoboRSIBench reveals when autonomous practice produces reusable skills versus brittle specialization. Project page: https://scalelab-evolve.github.io/roborsibench.github.io.",
+    "published_at": "2026-12-15T18:54:04Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.25122v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 5.7,
+    "facts": "RoboRSIBench 是一个面向具身智能体递归自我改进（RSI）的基准与评估框架。它基于连续仿真环境，包含厨房、生物实验室和超市三个领域的 30 个动态、时间关键和移动操作任务，组织为三层技能依赖有向无环图（DAG），并配有细粒度物理验证。采用两阶段 Playground-Exam 协议：智能体分配 6000 控制步的练习预算，获得分级重置反馈，将更新后的经验冻结为版本化快照，然后进行隔离的单次尝试评估。通过对比 Zero-Shot、Direct Practice 和 DAG Transfer，并在 EmbodiedEvo 与 RPent 两个代表性 RSI 智能体上测试，揭示自主练习何时产生可复用技能、何时产生脆弱的特化。",
+    "analysis": "该基准的核心贡献在于区分“可迁移能力增长”与“单任务轨迹记忆过拟合”，这是当前具身 RSI 评估的关键盲区。Playground-Exam 协议通过练习预算、版本化快照和隔离单次评估，有效防止了反复练习带来的成功率高估。三层技能依赖 DAG 为衡量跨任务迁移提供了结构化度量。摘要未给出具体对比结果数值，因此无法判断两个智能体的实际迁移表现。",
+    "technical_value": "为具身智能体的自我改进研究提供了可复现的评估协议和任务 DAG 结构，细粒度物理验证和版本化快照机制可作为 RSI 评测的标准设计参考。",
+    "impact": "有望推动具身 RSI 研究从单任务成功率转向可迁移能力评估，对机器人基础模型的持续学习与技能积累研究具有基准意义。",
+    "keywords": [
+      "递归自我改进",
+      "具身智能体",
+      "基准测试",
+      "技能迁移",
+      "DAG",
+      "仿真评估"
+    ]
+  },
+  {
+    "id": "4e1ca0d9955b9373",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "summary": "",
+    "published_at": "Tue, 15 Dec 2026 18:00:53 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 5.4,
+    "facts": "NVIDIA Kumo-Labs 表格语言预测模型，将表格上下文学习引入 LLM。来源为 Hugging Face 官方博客，未提供摘要内容。",
+    "analysis": "标题表明该工作试图让 LLM 直接以表格数据作为上下文进行预测，属于表格基础模型与 LLM 融合方向。由于缺少摘要和具体技术细节，无法评估其方法、数据规模或性能表现。",
+    "technical_value": "若实现表格上下文学习，可减少表格任务对专用特征工程的依赖，但需依据原文进一步核实。",
+    "impact": "NVIDIA 官方发布可能推动表格数据与 LLM 的统一建模，具体影响待原文确认。",
+    "keywords": [
+      "表格语言模型",
+      "上下文学习",
+      "LLM",
+      "NVIDIA"
+    ]
+  },
+  {
+    "id": "aded0687aeeb929f",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "summary": "",
+    "published_at": "Tue, 15 Dec 2026 15:13:08 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 5.4,
+    "facts": "IBM Research 发布关于构建鲁棒且领域自适应的表格基础模型的博客。来源为 Hugging Face 官方博客，未提供摘要内容。",
+    "analysis": "标题指向表格基础模型的鲁棒性与领域自适应问题，这是表格基础模型从通用预训练走向实际部署的关键挑战。缺少摘要，无法判断其具体方法（如预训练策略、领域适配技术）和实验结论。",
+    "technical_value": "领域自适应与鲁棒性是表格基础模型落地的核心问题，该工作可能提供相关方法参考，需原文核实。",
+    "impact": "IBM Research 的参与表明表格基础模型仍是工业界关注方向，具体影响待原文确认。",
+    "keywords": [
+      "表格基础模型",
+      "领域自适应",
+      "鲁棒性",
+      "IBM Research"
+    ]
+  },
+  {
+    "id": "210bc083ae5e1c97",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "summary": "",
+    "published_at": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/phonon-small",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 5.4,
+    "facts": "Phonon 开源三个文本转语音模型，体积从 12 MB 到 22 MB。来源为 Hugging Face 官方博客，未提供摘要内容。",
+    "analysis": "12–22 MB 的 TTS 模型体量极小，指向端侧或浏览器本地部署场景。开源三个模型表明其覆盖不同规模或质量档位。缺少摘要，无法评估语音质量、延迟和具体架构。",
+    "technical_value": "超小体积 TTS 模型对边缘设备和隐私敏感场景有实用价值，开源可降低本地语音合成门槛。",
+    "impact": "可能推动轻量级本地 TTS 的普及，具体影响取决于语音质量表现，需原文确认。",
+    "keywords": [
+      "文本转语音",
+      "小模型",
+      "开源",
+      "端侧部署"
+    ]
+  }
+]
