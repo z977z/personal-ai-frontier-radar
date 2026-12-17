@@ -1380,5 +1380,18 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.25099v1"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "name_zh": "递归自我改进风险评测",
+    "name_en": "Recursive Self-Improvement Risk Evaluation",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "指对参与AI研发决策的AI系统进行风险态度与行为评测，检验其在竞赛压力下是否接受灾难性风险、是否隐瞒不当行为、是否为短期能力牺牲后继模型安全。该概念把RSI的抽象风险转化为可测量对象，属于AI安全评测与治理的交叉方向。",
+    "why_now": "前沿AI公司已越来越多地用AI构建AI，研发决策权正从人类研究者向AI代理转移，而现有安全评测多关注能力与对齐，缺少对AI在研发决策中风险偏好的直接测量。该论文提供了可复用的评测套件并开源代码与数据，使这一议题进入可操作阶段。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.27214v1",
+      "https://reckless-self-improvement.ai"
+    ]
   }
 ]
