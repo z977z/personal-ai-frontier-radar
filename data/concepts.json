@@ -1393,5 +1393,18 @@
       "https://arxiv.org/abs/2612.27214v1",
       "https://reckless-self-improvement.ai"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "name_zh": "可执行特征标注",
+    "name_en": "Executable Feature Annotation",
+    "score": 8,
+    "maturity": "Emerging",
+    "explanation": "指将稀疏自编码器（SAE）等可解释性特征的自然语言描述，替换为可执行的逐 token 检测函数（如基于 (offset, token) 字面量的单调线性阈值函数），从而在自然触发率下直接验证特征语义，避免平衡准确率评估带来的偏差。",
+    "why_now": "SAE 特征描述在自然触发率下 F1 坍缩至 0.01–0.05，暴露了现有评估体系的系统性缺陷；同时该工作证明无需 LLM、单节点 7 小时即可标注 147k 特征，使可执行标注在成本上变得可行。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.29416v1",
+      "https://github.com/ansingh1214/feature-dissection"
+    ]
   }
 ]

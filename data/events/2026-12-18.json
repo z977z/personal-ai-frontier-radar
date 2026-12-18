@@ -1,0 +1,135 @@
+[
+  {
+    "id": "f6fb7da8863303d9",
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic creation, with editable project delivery and an analyzable evaluation protocol. Tasks are organized into three tiers of ground-truth determinacy: Deterministic tasks graded programmatically against exact targets (L1), Reference-Guided tasks combining reference checks with independent defect deduction (L2), and Open-Ended tasks evaluated through evidence-grounded rubrics calibrated to human judgment (L3). Across 13 evaluated agents, no system reaches 60/100 overall. Manus 2.0 ranks first overall, followed closely by GPT-6.3-astra and Gemini 4 Neon in the leading tier, with clear specialization across creative narrative editing (Manus 2.0), exact restoration and Code2Video synthesis (GPT-6.3-astra), and balanced cross-tier execution (Gemini 4 Neon). Across the vast majority of evaluated agents, programmatic video creation consistently outpaces real-footage post-production and long-horizon cutting, revealing fine-grained spatiotemporal precision and sustained narrative control as the decisive bottlenecks ahead.",
+    "published_at": "2026-12-17T18:58:00Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.29424v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.2,
+    "ai_score": 8,
+    "facts": "arXiv 论文提出 FrontierCutBench，一个端到端视频编辑与创作智能体基准，包含 9 个类别共 225 个真实任务，覆盖短视频到长视频的后期制作以及 Code2Video 与程序化创作，支持可编辑工程交付与可分析评测协议。任务分三层：L1 确定性任务按精确目标程序化评分；L2 参考引导任务结合参考检查与独立缺陷扣分；L3 开放式任务用基于证据、经人工判断校准的评分细则评估。评测 13 个智能体，无一整体达到 60/100；Manus 2.0 总分第一，GPT-6.3-astra 与 Gemini 4 Neon 紧随；Manus 2.0 擅长创意叙事剪辑，GPT-6.3-astra 擅长精确修复与 Code2Video 合成，Gemini 4 Neon 跨层均衡。多数智能体在程序化视频创作上优于真实素材后期与长时程剪辑，细粒度时空精度与持续叙事控制是决定性瓶颈。",
+    "analysis": "该基准填补了“端到端视频生产闭环”评测空白，此前基准多局限于视觉子任务、短片段扩散编辑或纯文本代理。三层确定性分级设计兼顾可自动评分与开放式质量，方法论上较严谨。结果显示程序化创作易、真实素材长时程剪辑难，揭示当前智能体在时空对齐与长上下文叙事一致性上的短板。",
+    "technical_value": "为视频智能体提供可复现的评测协议与可编辑工程交付标准，可作为能力诊断与迭代依据；需关注评分细则的人工校准成本与可复现性。",
+    "impact": "可能成为视频生成与编辑智能体的重要公共基准，推动行业从片段级演示转向完整生产流程的能力建设。",
+    "keywords": [
+      "视频编辑智能体",
+      "基准测试",
+      "Code2Video",
+      "多模态智能体",
+      "长时程任务"
+    ]
+  },
+  {
+    "id": "8eb066be3ee52a92",
+    "title": "Executable annotations of SAE features",
+    "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+    "published_at": "2026-12-17T18:56:59Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.29416v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.1,
+    "ai_score": 8,
+    "facts": "arXiv 论文“Executable annotations of SAE features”指出：SAE 特征在实践中通过描述使用，特征触发率约 10^-4，而 LLM 描述在平衡准确率上评估；按自然触发率重打分后，描述坍缩至 0.01–0.05 F1，且描述的概念比特征本身常见 40–200 倍。作者证明标注一个特征等价于学习关于 token 及其上下文 one-hot 编码的布尔函数，并用 (offset, token) 字面量上的单调线性阈值函数（LTF）为三个 GemmaScope 字典的每个特征学习该函数，在留出文本上直接作为逐 token 检测器评估。这些标注在该领域自身基准上超过 LLM 描述，在自然触发率下得分高约 5–24 倍。按此尺度评分，字典显现出平衡评估无法区分的分层，LTF 权重直接暴露多语言概念、模板化文本与叠加现象。方法未经修改应用于蛋白质语言模型，从纯序列表示中恢复出锌指间距、Kelch 重复、P-loop 基序等已知结构模体。三个 Gemma 字典共 147k 特征在单台四卡 GH200 节点上 7 小时完成标注与评估，流程中不含 LLM。代码与标注见 https://github.com/ansingh1214/feature-dissection。",
+    "analysis": "该工作直击 SAE 可解释性研究的评估偏差：平衡准确率掩盖了自然分布下的失效。将特征标注形式化为可执行布尔函数，使标注从自然语言描述变为可验证的逐 token 检测器，是方法论上的重要转向。LTF 的可解释权重还能揭示多语言与叠加结构，且跨模态迁移到蛋白质语言模型显示其通用性。",
+    "technical_value": "提供无需 LLM、低成本、可执行的 SAE 特征标注流水线，并开源 147k 特征标注，便于可解释性研究与安全审计复用。",
+    "impact": "可能重塑 SAE 特征评估标准，推动可解释性从描述性叙事走向可执行验证，对模型审计与机制可解释性社区影响显著。",
+    "keywords": [
+      "稀疏自编码器",
+      "SAE",
+      "可解释性",
+      "线性阈值函数",
+      "GemmaScope",
+      "机制可解释性"
+    ]
+  },
+  {
+    "id": "210bc083ae5e1c97",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "summary": "",
+    "published_at": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/phonon-small",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 7,
+    "facts": "Hugging Face 官方博客宣布开源三个文本转语音（TTS）模型，体积分别为 12 MB 至 22 MB，标题为“Phonon gets smaller”。输入未提供摘要正文，模型架构与音质指标未知。",
+    "analysis": "12–22 MB 的 TTS 模型属于极端轻量化路线，指向端侧、离线与低资源部署场景。开源三个不同体积档位，可能形成精度—体积的权衡梯度，便于在移动端、嵌入式与浏览器内选择。关键待验证点是自然度、延迟与多语言支持。",
+    "technical_value": "极小体积 TTS 对端侧语音交互、无障碍朗读与离线助手有直接工程价值；开源利于社区微调与蒸馏研究。",
+    "impact": "若音质可接受，将降低语音合成部署门槛，推动隐私敏感与无网络场景的语音应用。",
+    "keywords": [
+      "TTS",
+      "文本转语音",
+      "轻量化模型",
+      "开源",
+      "端侧部署"
+    ]
+  },
+  {
+    "id": "a282d2c804037aa6",
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to the source text, goes beyond the traditional idea of lexical matching used for relevance in early QA tasks, and the use of lexical models based on semantic distance or word overlap has declined in favor of NLI-based models and large fine-tuned models. The larger fine-tuned models tend to perform best on current special-purpose benchmarks such as AttributionBench despite struggling with OOD data. Still, exactly why human judgments of faithfulness should align better with LLM evaluators than those based on lexical entailment has never been fully explained. We address the problem with current entailment models by introducing bidirectionality and codifying that idea into a new evaluation modeling approach. We show that this approach is both lightweight and extensible yet competitive with SOTA LLM-based methods, avoiding the pitfalls of both standard NLI and word-overlap approaches. We further show that our model architecture is motivated by a deeper understanding of the gap between lexical distance and faithful claim attribution, exposing the conceptual mechanism behind attribution quality evaluation.",
+    "published_at": "2026-12-17T18:55:38Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.29410v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 7,
+    "facts": "arXiv 论文提出“Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation”。论文指出当前 LLM 问答系统为论断提供引用证据，但判断每个论断是否被引用证据充分支持仍是开放问题；归因质量评估超越传统词汇匹配，NLI 模型与大微调模型成为主流，后者在 AttributionBench 等专用基准表现最好但 OOD 表现不佳。作者引入双向性并构建新的评估建模方法，称其轻量、可扩展且与 SOTA LLM 评估方法竞争，并解释词汇距离与忠实归因之间差距的概念机制。",
+    "analysis": "核心贡献是把“论断—证据”忠实性判定从单向蕴含改为双向交叉编码打分，试图弥合 NLI 与 LLM 评判之间的鸿沟。双向设计可能捕捉证据对论断的支持与论断对证据的覆盖两个方向，从而减少单向蕴含的假阳性。论文强调轻量，意味着可替代昂贵的 LLM-as-judge 流水线。",
+    "technical_value": "为 RAG 与引用式问答提供更廉价、可解释的忠实性评估器，适合作为训练信号或线上监控组件；需关注其 OOD 泛化与基准对比细节。",
+    "impact": "若被采纳，可降低幻觉检测与引用核验的推理成本，影响 RAG 系统质量保障与评测标准。",
+    "keywords": [
+      "忠实性评估",
+      "归因质量",
+      "交叉编码器",
+      "NLI",
+      "RAG",
+      "幻觉检测"
+    ]
+  },
+  {
+    "id": "550c3be3456c79f4",
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outputs from recent anchors using latent-state and timestep geometry, calibrates this predictor from pre-call forecast errors, and reanchors once accumulated exposure indicates that further prediction is unreliable. It adds no neural evaluation on skipped steps and leaves the native schedule and solver unchanged. Its routing signal tracks the reuse error more closely than those of prior caches (Spearman $ρ{=}0.95$ against each method's own error, versus at most $0.50$, and $0.61$ against a common error, versus at most $0.36$). Across four world-model families and seven benchmarks, DARC is faster and more energy-efficient than prior caches on every family, reaching 2.4-3.0$\\times$ end-to-end speedup with 59-70\\% lower energy on the edge-class Jetson AGX Thor and up to 3.8$\\times$ across five GPU platforms, with near-reference quality. When all caches are tuned to the same speed, DARC stays closest to the unaccelerated model on all seven benchmarks.",
+    "published_at": "2026-12-17T18:59:57Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.29444v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.1,
+    "ai_score": 7,
+    "facts": "arXiv 论文提出 Defect-Adaptive Reanchoring Controller（DARC），一种免训练方法，用于加速边缘端视频世界模型。DARC 将每次新评估使用两次：作为预测完整模型输出的锚点，以及作为对其所替代预测的反馈。它利用潜在状态与时间步几何从近期锚点预测输出，用调用前预测误差校准预测器，并在累积暴露表明预测不可靠时重新锚定；跳过步骤不增加神经评估，不改变原生调度与求解器。路由信号与复用误差的相关性 Spearman ρ=0.95（各方法自身误差），对比此前方法最高 0.50；对共同误差为 0.61，对比最高 0.36。在四类世界模型家族、七个基准上，DARC 在每类家族上均比此前缓存更快更节能，在边缘级 Jetson AGX Thor 上实现 2.4–3.0 倍端到端加速、能耗降低 59–70%，跨五个 GPU 平台最高 3.8 倍，质量接近参考；所有缓存调至相同速度时，DARC 在全部七个基准上最接近未加速模型。",
+    "analysis": "视频世界模型采样需大量昂贵神经评估，缓存虽可跳过但误差不可观测。DARC 的关键洞察是把每次真实评估同时用作锚点与对预测的反馈，形成自适应重锚定闭环，且完全免训练、不改调度器，工程侵入性低。其路由信号与误差的高相关性解释了为何能在保持质量的同时获得稳定加速。",
+    "technical_value": "可直接叠加在现有世界模型推理栈上，适合边缘设备部署；免训练特性降低适配成本，跨模型家族与硬件平台的泛化结果增强可信度。",
+    "impact": "有助于把视频世界模型从云端实验推向边缘实时应用，如机器人仿真、交互式生成与端侧视频预测。",
+    "keywords": [
+      "视频世界模型",
+      "边缘推理",
+      "缓存加速",
+      "免训练",
+      "能效",
+      "Jetson"
+    ]
+  }
+]
