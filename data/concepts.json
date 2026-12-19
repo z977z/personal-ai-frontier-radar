@@ -1406,5 +1406,17 @@
       "https://arxiv.org/abs/2612.29416v1",
       "https://github.com/ansingh1214/feature-dissection"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "name_zh": "可执行特征标注",
+    "name_en": "Executable Feature Annotation",
+    "score": 6.6,
+    "maturity": "Emerging",
+    "explanation": "用可执行检测器（如线性阈值函数）替代稀疏自编码器特征的自然语言描述，使特征解释可直接在文本上运行和验证。",
+    "why_now": "论文显示 LLM 描述在自然流行度下评估会显著失配，而可执行标注在留出文本上可直接检测，并已公开代码与 147k 特征标注。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.29416v1"
+    ]
   }
 ]
