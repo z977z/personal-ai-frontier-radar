@@ -1418,5 +1418,18 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.29416v1"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "name_zh": "可执行特征标注",
+    "name_en": "Executable Feature Annotation",
+    "score": 6.7,
+    "maturity": "Emerging",
+    "explanation": "可执行特征标注指将稀疏自编码器（SAE）等可解释性特征从自然语言描述转为可运行的逐 token 检测器，例如用单调线性阈值函数在上下文与 token 字面量上学习布尔函数，并在留出文本上直接评估。相比 LLM 描述，它在自然 prevalence 下更可验证，且不依赖 LLM 标注流水线。",
+    "why_now": "输入中的论文指出 LLM 特征描述在自然 prevalence 下 F1 仅 0.01–0.05，而可执行 LTF 标注在领域基准上超过 LLM 描述、自然 prevalence 下得分高约 5–24 倍，并已在 147k 个 GemmaScope 特征上完成标注与开源，显示该方法已具备可复现的工程基础。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.29416v1",
+      "https://github.com/ansingh1214/feature-dissection"
+    ]
   }
 ]
