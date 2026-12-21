@@ -1,0 +1,132 @@
+[
+  {
+    "id": "377731d4928d96f5",
+    "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+    "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely studied together, and seldom with humans on the same team. We introduce Thaw, an open, deterministic, continuous-time world in which a team of scientists keeps a remote outpost supplied. A scenario file sets the world, and a clock mode sets how much time passes while each agent decides. Task modifiers include limited sight, messaging, a changing economy, threats that require joint action and a covertly harmful teammate; each can be compared with a reference scenario. Each seat on the team can be held by a language model, a trained policy, a scripted program or a person. In experiments with six language models, behavior measures show that models can survive threats without repelling them jointly, a distinction survival scores alone miss. On a fast supply task, longer delays reduce survival even when drawn independently of the current decision. The simulator, scenarios, adapters and run records are open source.",
+    "published_at": "2026-12-18T17:12:45Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.31169v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.7,
+    "ai_score": 7,
+    "facts": "论文提出Thaw，一个开放、确定性的连续时间世界模拟器，用于多智能体协作研究。场景文件设定世界，时钟模式设定每个智能体决策时流逝的时间。任务修饰符包括有限视野、消息传递、变化的经济、需要联合行动的威胁以及隐蔽有害队友。每个席位可由语言模型、训练策略、脚本程序或人类担任。在六个语言模型的实验中，行为指标显示模型能在不联合击退威胁的情况下生存；在快速补给任务中，更长的延迟会降低生存率，即使延迟与当前决策独立抽取。模拟器、场景、适配器和运行记录均开源。",
+    "analysis": "该工作填补了现有环境要么在智能体思考时暂停世界、要么面向固定频率训练策略的空白，将推理成本与协作需求放在同一框架下研究。其关键贡献在于把'思考时间'作为环境变量，并支持人机混合团队，这对评估LLM智能体在真实异步协作中的表现具有方法论价值。实验揭示的'生存但未联合击退威胁'现象说明单一生存指标会掩盖协作缺陷，提示需要更细粒度的行为度量。",
+    "technical_value": "提供可复现的连续时间多智能体基准，支持异构智能体（LLM、RL策略、脚本、人类）同场竞技，并内置可对比的参考场景与任务修饰符，便于消融研究。开源模拟器与运行记录降低了协作AI研究的工程门槛。",
+    "impact": "对多智能体协作、LLM智能体评估和人机混合团队研究有直接推动作用，可能成为连续时间协作基准的参考实现。",
+    "keywords": [
+      "连续时间模拟",
+      "多智能体协作",
+      "LLM智能体",
+      "人机混合团队",
+      "开源基准"
+    ]
+  },
+  {
+    "id": "466d66e01356d639",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "type": "official"
+      }
+    ],
+    "pre_score": 6.1,
+    "ai_score": 6,
+    "facts": "Hugging Face官方博客发布Qwen4 harness适配器，标题称其为'单个LoRA适配器'，用于在各推理层级实现高效智能体编码。输入未提供摘要正文。",
+    "analysis": "仅凭标题可判断这是面向智能体编码场景的轻量适配方案，强调单一LoRA覆盖多推理层级，意在降低部署与切换成本。由于缺少正文，具体架构、训练数据和基准结果无法核实，需以原文为准。",
+    "technical_value": "若如标题所述，单一LoRA适配器可跨推理层级复用，可能降低智能体编码场景的微调与推理开销，但需正文验证。",
+    "impact": "对智能体编码工具的落地效率有潜在影响，属于工程优化类发布。",
+    "keywords": [
+      "Qwen4",
+      "LoRA",
+      "智能体编码",
+      "适配器",
+      "Hugging Face"
+    ]
+  },
+  {
+    "id": "2e6a7222e8d25029",
+    "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+    "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a family of open language models focusing on five European languages (English, German, French, Italian, and Spanish), spanning text and vision-language understanding. We describe the full development pipeline: the pre-training of a 2.4-billion-parameter base model on 4.4 trillion tokens across three sequential phases; an instruct model obtained via Supervised Fine-Tuning on a curated multilingual mixture of 1.7M instruction-response pairs; and a Vision-Language model trained with a two-stage LLaVA-style recipe spanning general and document VQA, diagram understanding, captioning, and multilingual visual instruction following. A central concern across every stage is licensing compliance: we audit and, where necessary, regenerate training data to exclude content produced by proprietary models whose terms prohibit their use for pre-training, relying only on permissively licensed open-weight models, so that all released checkpoints are suitable for both research and commercial use. Villanova-2B-Base-2603 achieves the highest multilingual benchmark average among open models of comparable size, Villanova-2B-2603 leads all fully open models, and Villanova-2B-VL-2603 constitutes the first European licensing-audited vision-language model at this size. We report the architectural choices, training strategies, and benchmark evaluations for each stage, and release all resulting checkpoints to support transparent reuse and adaptation by the community.",
+    "published_at": "2026-12-18T17:01:01Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.31152v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.1,
+    "ai_score": 6,
+    "facts": "论文发布Villanova-2B，面向英语、德语、法语、意大利语和西班牙语的开放语言模型家族，覆盖文本与视觉语言理解。基座模型2.4B参数，在4.4万亿token上分三阶段预训练；指令模型基于170万条多语言指令-响应对做SFT；视觉语言模型采用两阶段LLaVA式配方，覆盖通用与文档VQA、图表理解、描述和多语言视觉指令跟随。全流程进行许可合规审计，排除禁止用于预训练的专有模型生成内容，仅使用宽松许可的开放权重模型。论文称Villanova-2B-Base-2603在同类规模开放模型中多语言基准平均分最高，Villanova-2B-2603在完全开放模型中领先，Villanova-2B-VL-2603是该规模首个经欧洲许可审计的视觉语言模型。所有检查点已发布。",
+    "analysis": "该工作的差异化在于许可合规审计贯穿数据与训练全流程，回应了欧洲语言覆盖不足与数据来源透明性问题。2.4B规模定位轻量可商用，适合资源受限场景。其基准领先声明需结合具体评测集解读，但开源检查点与审计流程本身具有可复现价值。",
+    "technical_value": "提供完整的多语言预训练、SFT与视觉语言训练流水线描述，以及许可审计方法，可作为合规开源模型开发的参考模板。",
+    "impact": "对欧洲多语言与多模态开源生态有补充作用，合规审计实践可能影响后续开放模型的发布标准。",
+    "keywords": [
+      "多语言模型",
+      "视觉语言模型",
+      "开源",
+      "许可合规",
+      "欧洲语言"
+    ]
+  },
+  {
+    "id": "e815e4437c0df01b",
+    "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+    "summary": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions. We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system that combines structured cultural knowledge distillation with preference-guided rationale synthesis to bridge this gap. CulturalSynth distills external knowledge into eight sociologically grounded cultural perspectives, generates preference-filtered chain-of-thought rationales, and releases CulturalSynth-WVS, a simulatable dataset of 15,040 culturally grounded country-question pairs covering 65 countries, augmented with post-hoc rationales for reproducible cross-cultural social simulation. Models fine-tuned on CulturalSynth-WVS achieve over 30% relative gains in 1-Jensen--Shannon divergence (1-JSD) and earth mover's distance (EMD), together with a 32% reduction in worst-case cross-cluster dispersion (the performance gap between the best- and worst-performing country clusters) on the World Values Survey, with transferable gains on Hofstede's Values Survey Module. Robustness check reveals a residual cultural/equity contribution of +0.09 to +0.13 in 1-JSD, confirming that the proposed pipeline contributes measurable equity value.",
+    "published_at": "2026-12-18T16:44:57Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.31127v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 6.0,
+    "ai_score": 6,
+    "facts": "论文提出CulturalSynth，一个耦合知识与推理的系统，结合结构化文化知识蒸馏与偏好引导的理由合成，用于跨文化意见分布预测。系统将外部知识蒸馏为八种社会学文化视角，生成经偏好过滤的思维链理由，并发布CulturalSynth-WVS数据集，包含覆盖65个国家的15,040个文化接地国家-问题对，附事后理由。在World Values Survey上，基于该数据集微调的模型在1-JSD和EMD上取得超过30%的相对提升，最差与最佳国家簇之间的离散度降低32%，并在Hofstede价值观调查模块上有可迁移增益。稳健性检验显示文化/公平贡献为+0.09至+0.13（1-JSD）。",
+    "analysis": "该工作针对LLM在非WEIRD国家分布预测上的偏差，通过可验证的文化知识接地与理由合成来提升公平性。其贡献不仅是数据集，还包括将文化视角结构化并生成可解释理由的流水线。30%以上的相对提升与离散度下降表明方法有效，但需注意评测集中于价值观调查类任务，泛化到其他社会模拟场景仍需验证。",
+    "technical_value": "发布可模拟数据集与知识-推理耦合流水线，提供可复现的跨文化社会模拟基线，八视角文化蒸馏与偏好过滤理由合成可迁移到其他文化敏感任务。",
+    "impact": "对跨文化社会模拟、公平性评估和LLM文化偏差缓解有推动作用，数据集可作为该方向的标准资源之一。",
+    "keywords": [
+      "跨文化预测",
+      "文化知识蒸馏",
+      "社会模拟",
+      "公平性",
+      "World Values Survey"
+    ]
+  },
+  {
+    "id": "751baef075806f40",
+    "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+    "summary": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif can make a mechanism plausible without establishing it. We introduce PhotoMechBench, 120 human-verified cases in which a system receives only a SMILES string, ranks three of 11 mechanism families, and justifies each with evidence. Mechanism recovery is scored against source-reported annotations, evidence support with mechanism-specific criteria (MechRubric), and both jointly with ES-nDCG@3. Neither chemistry-specialized models nor tool-augmented LLMs reliably outperform direct reasoning. We propose MechCAL, a planner-centered multi-agent loop that targets evidence gaps, collects structural and computational evidence, and audits each claim. Across three backbones, MechCAL improves ES-nDCG@3 by 40.4%-77.8% and Recall@3 by 31.1%-44.4% over direct reasoning.",
+    "published_at": "2026-12-18T16:50:59Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.31142v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.9,
+    "ai_score": 6,
+    "facts": "论文研究LLM智能体在分子光物理中的证据支撑问题，指出当前评估只看预测是否匹配参考答案，而非证据是否支持结论。提出PhotoMechBench，包含120个人工验证案例，系统仅接收SMILES字符串，对11个机制家族中的3个进行排序并为每个提供证据。机制恢复按来源标注评分，证据支撑按机制特定标准MechRubric评分，二者联合用ES-nDCG@3衡量。结果显示化学专用模型和工具增强LLM均不能可靠优于直接推理。提出MechCAL，一个以规划器为中心的多智能体循环，针对证据缺口收集结构与计算证据并审计每个主张。在三个骨干模型上，MechCAL将ES-nDCG@3提升40.4%-77.8%，Recall@3提升31.1%-44.4%。",
+    "analysis": "该工作把评估重心从答案正确性转向证据充分性，切中科学智能体的可信度痛点。PhotoMechBench的机制家族排序与证据审计设计具有领域针对性。MechCAL的规划-取证-审计循环在多个骨干上取得显著提升，说明结构化证据规划比单纯扩大模型或加工具更有效。局限在于基准规模120例，领域限于分子光物理。",
+    "technical_value": "提供带证据标准的科学智能体基准与可复用的多智能体证据规划框架，MechRubric评分标准可迁移到其他需要证据支撑的科学推理任务。",
+    "impact": "对科学发现类智能体的可信评估与设计有示范意义，可能推动'证据优先'的智能体评测范式。",
+    "keywords": [
+      "科学智能体",
+      "证据规划",
+      "分子光物理",
+      "多智能体",
+      "基准评测"
+    ]
+  }
+]

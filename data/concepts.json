@@ -1431,5 +1431,17 @@
       "https://arxiv.org/abs/2612.29416v1",
       "https://github.com/ansingh1214/feature-dissection"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "name_zh": "连续时间多智能体协作环境",
+    "name_en": "Continuous-Time Multi-Agent Collaboration Environment",
+    "score": 7,
+    "maturity": "Emerging",
+    "explanation": "指在智能体推理期间世界持续演化的模拟环境，将思考延迟、异步行动与团队协作纳入同一评估框架，支持语言模型、训练策略、脚本与人类混合组队。",
+    "why_now": "LLM智能体的推理耗时已成为真实部署中的关键变量，而现有基准多在暂停世界或固定频率下评估，无法同时刻画推理成本与协作需求；Thaw等开源环境使这一评估成为可能。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.31169v1"
+    ]
   }
 ]
