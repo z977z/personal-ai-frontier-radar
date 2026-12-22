@@ -1,0 +1,138 @@
+[
+  {
+    "id": "466d66e01356d639",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "type": "official"
+      }
+    ],
+    "pre_score": 6.1,
+    "ai_score": 7,
+    "facts": "Qwen 官方博客发布 Qwen4 harness adapters，标题称其为“单一 LoRA 适配器”，用于在每一推理层级实现高效 agentic coding。输入未提供摘要、模型规模、基准数据或发布细节。",
+    "analysis": "若标题所述成立，其核心卖点是“一个适配器覆盖多推理层级”，可降低为不同推理预算分别维护适配器的运维复杂度。但缺少量化结果，无法判断相对全量微调或按层级分别适配的收益。",
+    "technical_value": "可能涉及 LoRA 低秩适配、推理层级/预算条件化与 agentic coding 工具调用训练；具体方法未披露。",
+    "impact": "对本地化代码代理部署有潜在降本价值，但需等待基准与复现信息。",
+    "keywords": [
+      "Qwen4",
+      "LoRA",
+      "agentic coding",
+      "推理层级",
+      "适配器"
+    ]
+  },
+  {
+    "id": "dc80e4692acc3537",
+    "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+    "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generator",
+    "published_at": "2026-12-21T08:11:29Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.34255v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.9,
+    "ai_score": 7,
+    "facts": "论文提出 VS-Code Bench（ViSual-Code Bench），含 1373 个实例：523 个图像生成与编辑、500 个视频生成与编辑、350 个覆盖七类像素级视觉任务。比较语言模型、开源视觉生成模型与专用视觉模型；称编码代理在结构化任务上表现突出，GPT-6.3 Astra with Codex 在七项像素级任务中五项优于专用模型，但其去噪优势依赖一次精确重建。",
+    "analysis": "该工作把“用可执行代码生成视觉内容”作为可追踪、可组合的替代路径，并以统一基准检验多模态模型的生产能力而非仅理解能力。结论显示代码代理在结构化与像素级任务上有竞争力，但摘要也提示优势可能对特定重建条件敏感，需看完整评测细节。",
+    "technical_value": "基准覆盖图像/视频生成编辑与像素级预测，强调代码作为共享接口与可追溯性；适合评估多模态编码代理的视觉生产泛化。",
+    "impact": "可能推动视觉生成评测从“图像质量”转向“可执行、可编辑、可追踪”的代码化生产范式。",
+    "keywords": [
+      "VS-Code Bench",
+      "coding agents",
+      "多模态",
+      "视觉生成",
+      "像素级预测",
+      "基准"
+    ]
+  },
+  {
+    "id": "8d024b6ae88627b1",
+    "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students",
+    "summary": "Compressing a large language model into a smaller student trades away capability, but it is rarely clear which capability is lost or why. We study this with Progressive Fold Compression~(\\pfc): we distill Qwen3-4B into recurrent-depth students that share and iterate a block of middle layers, storing 22.6\\% fewer parameters. A controlled ladder of four models trained under one recipe attributes the MMLU gap, step by step, to the distillation recipe ($-25.0$pp), capacity compression from folding ($-9.2$pp), and reduced effective depth ($-11.1$pp). Near-chance natural language understanding (NLU) accuracy is not intrinsic to distillation: a full-capacity student retains 44.9\\% MMLU. At equal stored parameters, folding beats an identically trained non-shared student on perplexity, and on NLU against a single run that collapses. Fold placement trades perplexity for knowledge, and NLU collapse is placement- and budget-sensitive: one placement collapses in all three seeds until the per-GPU batch, and hence the token budget, is doubled. A jointly trained halting policy lowers expected fold FLOPs by up to 48.6\\% under soft-mix evaluation. Post-hoc fine-tuning on teacher reasoning traces and RL raise GSM8K from 3.9\\% to 31.2\\% at full capacity but to at most 8.4\\% when folded, while MMLU moves by at most 3.4pp.",
+    "published_at": "2026-12-21T07:59:06Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.34239v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.3,
+    "ai_score": 7,
+    "facts": "论文提出 Progressive Fold Compression（PFC），将 Qwen3-4B 蒸馏为共享并迭代中间层块的循环深度学生模型，参数减少 22.6%。受控四模型阶梯将 MMLU 差距归因于：蒸馏配方 -25.0pp、折叠带来的容量压缩 -9.2pp、有效深度降低 -11.1pp。全容量学生保留 44.9% MMLU；等存储参数下折叠在困惑度上优于同训练的非共享学生。联合训练停止策略在 soft-mix 评估下最多降低 48.6% 预期折叠 FLOPs。后训练在教师推理轨迹与 RL 上使全容量 GSM8K 从 3.9% 升至 31.2%，折叠模型最多 8.4%，MMLU 变化不超过 3.4pp。",
+    "analysis": "该研究把“能力损失”拆解为蒸馏、容量压缩与有效深度三类来源，方法学价值高于单一压缩率指标。结果显示折叠对困惑度友好，但对推理类能力（GSM8K）恢复有限，说明压缩收益与能力类型强相关。",
+    "technical_value": "提供可归因的压缩分析框架、折叠位置与预算敏感性观察，以及可学习停止策略降低计算量。",
+    "impact": "为循环深度/参数共享模型设计提供实证依据，提示压缩后需针对推理能力单独评估。",
+    "keywords": [
+      "模型压缩",
+      "循环深度",
+      "蒸馏",
+      "参数共享",
+      "Qwen3-4B",
+      "MMLU",
+      "GSM8K"
+    ]
+  },
+  {
+    "id": "4c0e1794cb9a6a30",
+    "title": "AgenticDTCO: LLM-Guided Design-Technology Co-Optimization with Partial Cell Characterization and In-Loop Instance-Level Vt Assignment",
+    "summary": "Design-technology co-optimization (DTCO) improves system power and performance, but each technology setting requires a costly cell-to-system EDA evaluation. Existing searches select candidates and allocate budgets by preset rules and defer threshold voltage ($V_{\\mathrm{t}}$) assignment until after the technology search, so they cannot follow the results as they arrive. We therefore present AgenticDTCO, in which a large language model controller decides in every round which candidates to probe, which cell libraries to complete, and which designs to evaluate. It combines partial cell characterization with in-loop instance-level $V_{\\mathrm{t}}$ (iVt) assignment. Partial cell characterization corrects the predictions of a candidate before its library is completed, reducing the power and period prediction errors from 1.60% and 1.14% to below 0.2%. In-loop iVt assignment lets variants of evaluated designs compete with new technology settings, so that mixed-$V_{\\mathrm{t}}$ results guide candidate selection during the search. On an ASAP7 multiply-accumulate array, AgenticDTCO with 30 system evaluations nearly matches the hypervolume that the same loop with preset rules reaches with 90, with 71.4% less total time, and exceeds a sequential flow with post-search $V_{\\mathrm{t}}$ assignment by 28.2%.",
+    "published_at": "2026-12-21T07:32:43Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.34201v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.3,
+    "ai_score": 7,
+    "facts": "论文提出 AgenticDTCO，由 LLM 控制器每轮决定探测哪些候选、补全哪些单元库、评估哪些设计，并结合部分单元表征与环内实例级 Vt（iVt）分配。部分单元表征将候选的功耗与周期预测误差从 1.60% 和 1.14% 降至 0.2% 以下。在 ASAP7 乘加阵列上，30 次系统评估接近预设规则 90 次达到的超体积，总时间减少 71.4%，并比搜索后 Vt 分配的串行流程高 28.2%。",
+    "analysis": "该工作把 LLM 作为搜索控制器嵌入 EDA 闭环，关键创新是让部分表征与 iVt 分配在搜索过程中即时反馈，而非事后处理。结果支持“更少评估、更快收敛”的主张，但摘要仅给出单一设计案例。",
+    "technical_value": "LLM 驱动的设计-工艺协同优化、部分单元表征、环内实例级阈值电压分配与预算自适应。",
+    "impact": "对芯片设计自动化中的昂贵评估预算分配有直接参考价值，可能减少 DTCO 迭代成本。",
+    "keywords": [
+      "AgenticDTCO",
+      "LLM",
+      "DTCO",
+      "EDA",
+      "Vt 分配",
+      "ASAP7",
+      "设计优化"
+    ]
+  },
+  {
+    "id": "c588fd1fbc7c45d6",
+    "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+    "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must repeatedly scan the entire interaction history, whereas cascading retrieval reduces cost but risks irreversibly excluding relevant evidence. Iterative retrieval also cannot reliably detect omissions when the retrieved context provides no indication that relevant evidence is missing. We introduce RepeatMem, an attachable retrieval module that materializes reusable, query-independent key-to-session access paths as sessions arrive. At inference time, RepeatMem generates a Boolean selection program based on the given query, derives scope conditions, expands candidates from constituent posting lists, and ranks them using logical distance and key specificity. The resulting scope-aware ranking is fused with the native agent-memory retrieval result. Experiments on three long-term memory benchmarks with three agent memory systems show that RepeatMem consistently improves retrieval accuracy and evidence coverage, as well as downstream answer quality, while remaining far more efficient than full-scan retrieval. Our code is available at this link: https://github.com/asmath472/RepeatMem.",
+    "published_at": "2026-12-21T08:10:05Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.34253v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.2,
+    "ai_score": 7,
+    "facts": "论文提出 RepeatMem，一种可附加的检索模块，在会话到达时物化可复用、与查询无关的 key-to-session 访问路径。推理时根据查询生成布尔选择程序，推导范围条件，从倒排列表扩展候选，并用逻辑距离与键特异性排序，再与原生代理记忆检索结果融合。在三个长期记忆基准、三个代理记忆系统上，检索准确率、证据覆盖率与下游答案质量均提升，且比全扫描检索更高效。代码已公开。",
+    "analysis": "该工作针对“范围完整查询”中遗漏证据会改变答案的问题，试图在覆盖与成本之间取得折中。其可附加设计与公开代码有利于在现有代理记忆系统上验证。",
+    "technical_value": "范围感知检索、布尔选择程序、倒排列表候选扩展、逻辑距离排序与结果融合。",
+    "impact": "对长时程代理记忆的可靠性与效率有实际改进潜力，尤其适合需要完整证据覆盖的查询。",
+    "keywords": [
+      "RepeatMem",
+      "代理记忆",
+      "范围感知检索",
+      "长时程",
+      "证据覆盖",
+      "检索增强"
+    ]
+  }
+]

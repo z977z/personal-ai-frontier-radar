@@ -1443,5 +1443,17 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.31169v1"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "name_zh": "代码化视觉生成与可追踪多模态代理",
+    "name_en": "Code-as-Visual-Production and Traceable Multimodal Agents",
+    "score": 7,
+    "maturity": "Emerging",
+    "explanation": "以可执行代码（如 SVG、Pillow、Blender）作为图像/视频生成、编辑与像素级预测的统一接口，使多模态模型的推理过程可组合、可编辑、可追踪。VS-Code Bench 提供了覆盖图像、视频与像素级任务的评测证据，显示编码代理在结构化任务上具备竞争力，但优势对具体条件敏感。",
+    "why_now": "多模态模型正从“理解”扩展到“生产”，而扩散/流匹配生成的可解释性不足；代码化路径同时提供统一接口与可追踪性，且已有基准与代理框架开始验证。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.34255v1"
+    ]
   }
 ]
