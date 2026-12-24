@@ -1455,5 +1455,19 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.34255v1"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "name_zh": "代理运行时安全监督",
+    "name_en": "Agent Runtime Security Oversight",
+    "score": 5.5,
+    "maturity": "Emerging",
+    "explanation": "指在 AI 代理执行动作的运行时内置监督代理或守卫机制，实时评估并拦截风险动作，而非仅依赖事后过滤或静态策略。",
+    "why_now": "随着 Web 代理、具身代理和桌面代理开始执行真实世界动作，帮助性与无害性冲突、策略遵循缺口和实时风险控制成为部署瓶颈，主流实验室开始推出内置安全监督代理。",
+    "evidence_urls": [
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "https://arxiv.org/abs/2612.39754v1",
+      "https://arxiv.org/abs/2612.39739v1"
+    ]
   }
 ]
