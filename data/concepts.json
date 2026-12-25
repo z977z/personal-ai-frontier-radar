@@ -1469,5 +1469,18 @@
       "https://arxiv.org/abs/2612.39754v1",
       "https://arxiv.org/abs/2612.39739v1"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "name_zh": "权重空间编程",
+    "name_en": "Weight-Space Programming",
+    "score": 5.7,
+    "maturity": "Emerging",
+    "explanation": "让 LLM 直接把算法步骤写入 transformer 权重，再通过循环结构重复执行，从而把“解释算法”转为“在权重中实现算法”。",
+    "why_now": "Looped Weight-Space Programming 在 Maze-Hard 上以 20K 权重达到 100% 解决率，而同架构梯度下降训练为 0%，并泛化到 100,000×100,000 迷宫，显示该路线在算法执行与长度外推上的潜力。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.41432v1",
+      "https://github.com/mbzuai-oryx/LoopedWSP"
+    ]
   }
 ]
