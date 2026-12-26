@@ -1,0 +1,127 @@
+[
+  {
+    "id": "466d66e01356d639",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "type": "official"
+      }
+    ],
+    "pre_score": 6.1,
+    "ai_score": 6.1,
+    "facts": "Hugging Face 官方博客发布 Qwen4 harness adapters，称其为单一 LoRA 适配器，可在各推理层级实现高效 agentic coding。",
+    "analysis": "单一 LoRA 覆盖多推理层级，若属实可降低 agentic coding 的适配与部署成本；但输入未给出基准、延迟或兼容性数据，需以原文验证。",
+    "technical_value": "LoRA 多层级复用思路对低成本 agent 工具链有参考价值。",
+    "impact": "可能影响 Qwen4 生态中编码代理的适配方式。",
+    "keywords": [
+      "Qwen4",
+      "LoRA",
+      "agentic coding",
+      "harness adapter"
+    ]
+  },
+  {
+    "id": "7d1b4b83fcb1a5ed",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+    "published_at": "2026-12-24T18:56:31Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.41432v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 5.7,
+    "facts": "论文提出 looped weight-space programming：让 LLM 将算法单步写入 transformer block 权重，再由循环 transformer 重复执行；在 Maze-Hard 上 20K 权重的手写 transformer 解决 100% 测试迷宫，梯度下降训练同架构为 0%；可泛化至 100,000×100,000 迷宫，并在另外八个基准上以 1–37 美元 token 成本达到 100%。代码与权重已公开。",
+    "analysis": "该工作把“写权重”而非“写文本”作为算法执行载体，挑战端到端训练范式；其价值在于为优化与可解释性研究提供已知解测试床，但结论依赖特定任务与构造方式。",
+    "technical_value": "循环权重编程与确定性单步执行带来强长度泛化，适合算法推理与可解释性基准。",
+    "impact": "可能推动“手写 transformer”作为研究工具，而非直接替代通用训练。",
+    "keywords": [
+      "weight-space programming",
+      "looped transformer",
+      "algorithmic reasoning",
+      "interpretability"
+    ]
+  },
+  {
+    "id": "991a6a764dfaeb0d",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value, together with constructions that approach it from below, and the next started from its claims and proved the value. The second proof works directly on the triangulations, without the chains of disks through which the best bounds had been proved since 2011. We have checked both proofs, and their numerical steps are verified with interval arithmetic. Ramulus also starts lines of research. From one paragraph that describes a topic, it poses research questions and assesses the impact, novelty and feasibility of each question after a first attempt to answer it. A campaign on one of these questions produced a complete study that certifies, query by query, what a dense retrieval index cannot retrieve. Together, these results span every stage of a line of research, from the first idea to closure.",
+    "published_at": "2026-12-24T18:57:07Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.41435v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.6,
+    "ai_score": 5.6,
+    "facts": "论文提出 Ramulus 多智能体系统，以普通程序维护的 claim 树支撑跨会话、跨 campaign 的持续研究；称其确定平面 Delaunay 三角剖分最坏 stretch factor 为 1.5934986...，此前上下界为 1.5932 与 1.5949，并给出两种证明，数值步骤经区间算术验证；系统还可从一段主题描述提出研究问题并评估影响、新颖性与可行性。",
+    "analysis": "核心贡献是把长时研究状态外置为可审计 claim 树，缓解单会话判断退化；数学结果若经同行验证将具标志性，但输入仅来自论文自述。",
+    "technical_value": "claim 树 + 多智能体交接为长程科研自动化提供可复用架构。",
+    "impact": "对 AI 辅助数学研究与持续研究代理有示范意义。",
+    "keywords": [
+      "multi-agent",
+      "sustained research",
+      "claim tree",
+      "Delaunay triangulation"
+    ]
+  },
+  {
+    "id": "b2a0c3cc90b1ac27",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "",
+    "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 5.5,
+    "facts": "NVIDIA 在 Hugging Face 发布博客，主题为从提示到动作的 agentic control，涉及 Microduck、Isaac Sim 与 Jetson Orin Nano。",
+    "analysis": "该内容指向仿真到边缘设备的代理控制链路；输入无摘要与性能数据，具体能力需查原文。",
+    "technical_value": "Isaac Sim 与 Jetson 组合适合机器人代理的仿真训练与边缘部署验证。",
+    "impact": "可能降低具身代理在 NVIDIA 边缘平台上的原型门槛。",
+    "keywords": [
+      "agentic control",
+      "Isaac Sim",
+      "Jetson Orin Nano",
+      "Microduck"
+    ]
+  },
+  {
+    "id": "4d17693c3eb0296f",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "summary": "",
+    "published_at": "Thu, 17 Dec 2026 17:52:43 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 5.4,
+    "facts": "IBM Granite 发布 Granite Switch 4.1.2 博客，主题为用 Granite Switch 增强前沿模型。",
+    "analysis": "从标题看是模型路由/增强组件更新；输入无摘要，无法确认路由策略、支持模型与性能。",
+    "technical_value": "模型切换与增强层可降低前沿模型调用成本，但需原文数据支撑。",
+    "impact": "影响企业侧多模型编排与成本控制方案。",
+    "keywords": [
+      "Granite Switch",
+      "IBM Granite",
+      "model routing",
+      "frontier models"
+    ]
+  }
+]

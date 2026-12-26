@@ -1482,5 +1482,18 @@
       "https://arxiv.org/abs/2612.41432v1",
       "https://github.com/mbzuai-oryx/LoopedWSP"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "name_zh": "循环权重空间编程",
+    "name_en": "Looped Weight-Space Programming",
+    "score": 5.7,
+    "maturity": "Emerging",
+    "explanation": "让 LLM 将算法单步写入 transformer block 权重，再由循环 transformer 按输入规模重复执行，以确定性权重而非文本承载算法。",
+    "why_now": "论文显示手写权重在 Maze-Hard 上 100% 成功而梯度下降训练同架构为 0%，并可泛化至 100,000×100,000 迷宫，为优化与可解释性研究提供已知解测试床。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.41432v1",
+      "https://github.com/mbzuai-oryx/LoopedWSP"
+    ]
   }
 ]
