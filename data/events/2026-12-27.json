@@ -1,0 +1,132 @@
+[
+  {
+    "id": "991a6a764dfaeb0d",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value, together with constructions that approach it from below, and the next started from its claims and proved the value. The second proof works directly on the triangulations, without the chains of disks through which the best bounds had been proved since 2011. We have checked both proofs, and their numerical steps are verified with interval arithmetic. Ramulus also starts lines of research. From one paragraph that describes a topic, it poses research questions and assesses the impact, novelty and feasibility of each question after a first attempt to answer it. A campaign on one of these questions produced a complete study that certifies, query by query, what a dense retrieval index cannot retrieve. Together, these results span every stage of a line of research, from the first idea to closure.",
+    "published_at": "2026-12-24T18:57:07Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.41435v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.6,
+    "ai_score": 8.5,
+    "facts": "Ramulus 是多智能体系统，用普通程序维护的声明树保持研究连续性。它确定了平面 Delaunay 三角剖分的最坏拉伸因子为 1.5934986...，此前上下界为 1.5932 与 1.5949，该问题开放近四十年。系统用两种方式证明，数值步骤经区间算术验证。Ramulus 还能从一段主题描述提出研究问题并评估影响、新颖性与可行性，并完成一项关于稠密检索索引无法检索内容的完整研究。",
+    "analysis": "Ramulus 将长周期研究拆解为可跨会话延续的声明树，展示了多智能体系统在数学证明与自主选题上的潜力。其核心创新在于持久化研究状态与跨 campaign 衔接，而非单次会话能力。需关注证明验证的独立性与系统在更广泛领域的可复现性。",
+    "technical_value": "声明树驱动的多智能体研究框架，支持跨会话状态延续、问题生成与影响评估，为长周期自主研究提供工程范式。",
+    "impact": "若可复现，将推动 AI 从短会话助手向持续研究系统演进，对数学、检索与科学发现流程产生示范效应。",
+    "keywords": [
+      "多智能体",
+      "持续研究",
+      "Delaunay 三角剖分",
+      "声明树",
+      "自主选题"
+    ]
+  },
+  {
+    "id": "7d1b4b83fcb1a5ed",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+    "published_at": "2026-12-24T18:56:31Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.41432v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 8.0,
+    "facts": "论文提出 looped weight-space programming：让 LLM 将算法单步写入 transformer 块权重，再由循环 transformer 重复执行。在 Maze-Hard 上，20K 权重的写入式 transformer 解决 100% 测试迷宫，而梯度下降训练同架构解决 0%；16 倍宽变体仍为 0%。写入权重可泛化至 100,000×100,000 迷宫。相同方法在另外八个基准上达到 100%，每个基准 token 成本 1 至 37 美元。代码与权重已开源。",
+    "analysis": "该工作将 LLM 从文本解释者转为权重编程器，利用循环结构实现长度泛化，挑战了纯梯度下降在算法推理上的有效性。其意义在于提供已知解用于测试优化与可解释性方法，但需关注任务范围与写入流程的通用性。",
+    "technical_value": "权重空间编程与循环 transformer 结合，实现算法步骤的确定性重复，具备强长度泛化能力，为算法推理和可解释性研究提供可控测试平台。",
+    "impact": "可能影响 LLM 算法推理、程序合成与权重编辑研究方向，并为优化器与可解释性研究提供新基准。",
+    "keywords": [
+      "looped transformer",
+      "weight-space programming",
+      "算法推理",
+      "长度泛化",
+      "Maze-Hard"
+    ]
+  },
+  {
+    "id": "86f18b9717d01f6f",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x e",
+    "published_at": "2026-12-24T18:58:11Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.41437v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.3,
+    "ai_score": 7.5,
+    "facts": "RUA-R1 从 Qwen3.8-27B 通过在线强化学习训练，覆盖 13,890 个场景、7 个模拟器、5 个物理引擎与 10 种机器人形态。RUA-Harness 支持跨形态探索，RUA-Infra 平衡异步 rollout，DAGPO 结合异步优化与渐进前沿课程。在 LIBERO、LIBERO-PRO、RoboLab-120 与 RoboTwin 2.0 上平均成功率 80.0%，较 Qwen3.8-27B 提升 60.1 个百分点；LIBERO 89.0%，零样本 LIBERO-PRO 88.3%，并保留多模态、数学与编码能力。零样本迁移至四个单臂与双臂物理机器人平台，在配对试验中与 GPT-6 Astra 相当，最高 3.1 倍效率。",
+    "analysis": "该工作表明模拟器多样性可改变物理泛化随经验扩展的规律，固定域训练会平台化，而广覆盖加前沿采样可维持增益。其工程贡献在于跨模拟器异步训练基础设施与课程策略，但需关注模拟到现实的差距与安全约束。",
+    "technical_value": "跨模拟器、跨形态在线 RL 训练框架，结合 DAGPO 与前沿课程，提升样本效率与零样本迁移能力。",
+    "impact": "可能推动通用机器人智能体训练范式从单模拟器转向多模拟器规模化，并影响具身智能的泛化评估。",
+    "keywords": [
+      "RUA-R1",
+      "机器人智能体",
+      "在线强化学习",
+      "跨模拟器",
+      "DAGPO"
+    ]
+  },
+  {
+    "id": "d5543480f675e4ab",
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could be used to improve AI systems' ability to detect unusual cases, anticipate severe outcomes, and generate insights. We build EdgeCase-EHR, a knowledge base of case reports reformulated into realistic single-hospitalization electronic health record notes linked to outcomes and authors' insights. Because retrospective reports mix visits and hindsight, we develop Case2EHR, a pipeline with verified corrections to limit temporal leakage and misattribution. We introduce insight generation, a single-case discovery task testing whether LLMs, given only one hospital record and no cues, identify what is unusual and state implications, hypotheses, and research questions. We evaluate 15 LLMs on admission-time outcome prediction and insight generation using post-cutoff reports. GPT-6.3 Astra reaches only 16.7-20.4% precision on sepsis and acute organ failure, and models miss most authors' insights, especially on mechanisms and research questions. Fine-tuning open LLMs improves prediction and beats zero-shot prompting on acute organ failure. We hope our work will help turn reported anomalies into a continually updated library for training and evaluating AI at the edge of medical understanding.",
+    "published_at": "2026-12-24T18:54:27Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.41423v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 7.0,
+    "facts": "论文构建 EdgeCase-EHR 知识库，将病例报告重构为单次住院电子健康记录笔记，并关联结局与作者见解。提出 Case2EHR 流程以减少时间泄漏与错误归因。引入 insight generation 任务，评估 15 个 LLM 在入院时结局预测与见解生成上的表现。GPT-6.3 Astra 在脓毒症与急性器官衰竭上的精确率仅 16.7%–20.4%，模型遗漏多数作者见解，尤其在机制与研究问题上。微调开源 LLM 可改善预测，并在急性器官衰竭上优于零样本提示。",
+    "analysis": "该工作将罕见病例报告转化为可评估的 EHR 任务，揭示当前 LLM 在异常识别与见解生成上的显著短板。其价值在于提供持续更新的评测库与防泄漏流程，但需关注病例报告重构的保真度与临床适用边界。",
+    "technical_value": "EdgeCase-EHR 与 Case2EHR 提供异常病例评测基准与数据构建流程，insight generation 任务可衡量模型发现异常并生成假设的能力。",
+    "impact": "可能推动医疗 AI 从常规预测转向异常检测与临床见解生成，并为模型安全评估提供新维度。",
+    "keywords": [
+      "EdgeCase-EHR",
+      "病例报告",
+      "异常检测",
+      "见解生成",
+      "临床 LLM"
+    ]
+  },
+  {
+    "id": "466d66e01356d639",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "type": "official"
+      }
+    ],
+    "pre_score": 6.1,
+    "ai_score": 6.5,
+    "facts": "Qwen 发布 Qwen4 harness adapters，声称通过单一 LoRA 适配器支持不同推理级别的 agentic coding。来源为 Hugging Face 官方博客，发布日期 2026-12-18。",
+    "analysis": "该发布聚焦于用单一 LoRA 适配器覆盖多种推理强度，降低多适配器维护成本，可能提升 agentic coding 场景的部署效率。但输入未提供具体基准、适配器规模或性能数据，需以官方博客原文为准。",
+    "technical_value": "单一 LoRA 适配器实现多推理级别切换，可能减少模型变体管理复杂度，适合需要动态调整推理预算的编码代理。",
+    "impact": "若效果得到验证，可降低 agentic coding 的部署与运维成本，并推动适配器复用范式。",
+    "keywords": [
+      "Qwen4",
+      "LoRA",
+      "agentic coding",
+      "推理级别",
+      "适配器"
+    ]
+  }
+]

@@ -1495,5 +1495,18 @@
       "https://arxiv.org/abs/2612.41432v1",
       "https://github.com/mbzuai-oryx/LoopedWSP"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "name_zh": "循环权重空间编程",
+    "name_en": "Looped Weight-Space Programming",
+    "score": 8.0,
+    "maturity": "Emerging",
+    "explanation": "让 LLM 将算法单步写入 transformer 块权重，再由循环 transformer 重复执行，以确定性循环实现长度泛化与算法推理。",
+    "why_now": "论文显示写入式 transformer 在 Maze-Hard 上以 20K 权重解决 100% 测试迷宫，而梯度下降训练同架构为 0%，并在八个基准上达到 100%，成本 1 至 37 美元，提供了可测试优化与可解释性方法的新工具。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.41432v1",
+      "https://github.com/mbzuai-oryx/LoopedWSP"
+    ]
   }
 ]
