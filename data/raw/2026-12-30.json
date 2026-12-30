@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "published_at": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936787+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face",
+    "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936817+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936823+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "source": "Hugging Face",
+    "published_at": "Thu, 17 Dec 2026 19:24:18 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936826+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "source": "Hugging Face",
+    "published_at": "Thu, 17 Dec 2026 17:52:43 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936829+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "source": "Hugging Face",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936832+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "source": "Hugging Face",
+    "published_at": "Thu, 17 Dec 2026 00:00:00 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936834+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "source": "Hugging Face",
+    "published_at": "Wed, 16 Dec 2026 12:20:44 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936837+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "source": "Hugging Face",
+    "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936840+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "source": "Hugging Face",
+    "published_at": "Tue, 15 Dec 2026 15:47:52 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936843+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "source": "Hugging Face",
+    "published_at": "Tue, 15 Dec 2026 15:13:08 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936845+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  },
+  {
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "source": "Hugging Face",
+    "published_at": "Tue, 15 Dec 2026 00:00:00 GMT",
+    "retrieved_at": "2026-12-30T07:12:50.936848+00:00",
+    "summary": "",
+    "content": "",
+    "source_type": "official"
+  }
+]

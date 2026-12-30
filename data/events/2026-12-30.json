@@ -1,0 +1,132 @@
+[
+  {
+    "id": "466d66e01356d639",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "type": "official"
+      }
+    ],
+    "pre_score": 6.1,
+    "ai_score": 7.5,
+    "facts": "Hugging Face 官方博客发布 Qwen4 harness adapters，标题称其为“单一 LoRA 适配器”，用于在各推理等级下实现高效 agentic coding。",
+    "analysis": "若标题所述成立，单一 LoRA 适配器覆盖多个推理等级，意味着可在同一基座模型上通过适配器切换推理深度，降低多模型部署与维护成本。但输入未提供基准数据、适配器规模或推理等级定义，实际效果需以原文为准。",
+    "technical_value": "LoRA 适配器复用与推理等级路由是 agentic coding 落地的关键工程点，可能降低多档位推理的部署复杂度。",
+    "impact": "对代码智能体产品的成本与延迟优化有参考价值，影响范围取决于适配器是否可跨推理等级稳定泛化。",
+    "keywords": [
+      "Qwen4",
+      "LoRA",
+      "agentic coding",
+      "推理等级",
+      "适配器"
+    ]
+  },
+  {
+    "id": "b2a0c3cc90b1ac27",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "",
+    "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 6.5,
+    "facts": "NVIDIA 在 Hugging Face 发布博客，标题为“From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano”，涉及在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行智能体控制。",
+    "analysis": "该事件指向“提示到动作”的具身智能体控制链路，仿真环境与边缘设备并提，说明关注从仿真训练到边缘部署的衔接。输入未给出控制精度、任务成功率或硬件配置细节。",
+    "technical_value": "Isaac Sim 仿真与 Jetson 边缘推理的组合是机器人智能体落地的典型栈，具备可复现的工程参考价值。",
+    "impact": "对具身智能与边缘机器人开发者有直接参考意义，实际影响取决于开源程度与任务复杂度。",
+    "keywords": [
+      "Isaac Sim",
+      "Jetson Orin Nano",
+      "具身智能",
+      "智能体控制",
+      "Microduck"
+    ]
+  },
+  {
+    "id": "1128ad97a2b6b39d",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "summary": "",
+    "published_at": "Mon, 21 Dec 2026 18:12:39 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "type": "official"
+      }
+    ],
+    "pre_score": 4.9,
+    "ai_score": 6.5,
+    "facts": "LiquidAI 在 Hugging Face 发布博客，标题称使用 DFlash2 drafters 可在笔记本和手机上实现最高 4.5 倍加速的 LFM3。",
+    "analysis": "标题给出“最高 4.5 倍”的加速声明，场景为笔记本与手机端，指向端侧推理优化。该数字为标题自述，输入未提供基准条件、模型尺寸与硬件型号，需以原文验证。",
+    "technical_value": "draft 模型加速端侧推理是降低延迟的成熟路径，DFlash2 的具体设计对端侧部署有参考价值。",
+    "impact": "对端侧 AI 应用的成本与体验有潜在影响，实际增益取决于设备与任务分布。",
+    "keywords": [
+      "LFM3",
+      "DFlash2",
+      "端侧推理",
+      "推理加速",
+      "LiquidAI"
+    ]
+  },
+  {
+    "id": "119fead138e61f9e",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "summary": "",
+    "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/tokenizers-v1-release",
+        "type": "official"
+      }
+    ],
+    "pre_score": 4.9,
+    "ai_score": 6.5,
+    "facts": "Hugging Face 发布博客“tokenizers v1.0.0: Faster. Correct. Everywhere.”，宣布 tokenizers 1.0.0 版本，标题强调更快、正确与跨平台。",
+    "analysis": "tokenizers 是 NLP 与 LLM 流水线的基础组件，1.0.0 版本发布意味着接口与行为趋于稳定，标题强调性能与正确性。输入未提供基准数据与迁移说明。",
+    "technical_value": "分词库的稳定版本对训练与推理流水线的可复现性与性能有基础性价值。",
+    "impact": "对广泛使用 Hugging Face tokenizers 的工程团队有直接影响，升级需关注兼容性。",
+    "keywords": [
+      "tokenizers",
+      "v1.0.0",
+      "分词",
+      "性能",
+      "跨平台"
+    ]
+  },
+  {
+    "id": "93e9cdf0140c8b1e",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "summary": "",
+    "published_at": "Tue, 15 Dec 2026 15:47:52 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "type": "official"
+      }
+    ],
+    "pre_score": 4.9,
+    "ai_score": 6.5,
+    "facts": "Multiverse Computing 在 Hugging Face 发布博客，标题称 Ash 可在 8 GB Jetson 上驱动真实机械臂，技能在仿真中学习。",
+    "analysis": "该事件指向仿真学习技能迁移到真实机械臂，并强调 8 GB Jetson 的边缘部署约束，属于低成本具身智能落地案例。输入未提供任务成功率与迁移方法细节。",
+    "technical_value": "仿真到真实的技能迁移与低显存边缘部署是机器人落地的关键工程问题，具备参考价值。",
+    "impact": "对边缘机器人与仿真训练开发者有直接参考意义，影响取决于可复现性。",
+    "keywords": [
+      "Ash",
+      "Jetson",
+      "机械臂",
+      "仿真到真实",
+      "边缘部署"
+    ]
+  }
+]

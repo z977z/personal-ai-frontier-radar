@@ -1508,5 +1508,20 @@
       "https://arxiv.org/abs/2612.41432v1",
       "https://github.com/mbzuai-oryx/LoopedWSP"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "name_zh": "端侧智能体推理优化",
+    "name_en": "On-Device Agentic Inference Optimization",
+    "score": 7,
+    "maturity": "Emerging",
+    "explanation": "指通过适配器复用、草稿模型加速、推理框架扩展与低显存部署等手段，在笔记本、手机与边缘设备上运行具备工具调用与多模态能力的智能体。输入事件中 Qwen4 单 LoRA 适配器、LFM3 的 DFlash2 加速、Jetson 上的机械臂控制与浏览器端 Diffusers.js 均指向该方向。",
+    "why_now": "多条官方博客在同一时间窗口集中出现端侧加速、边缘机器人与浏览器本地生成，显示端侧智能体从单点实验走向工程化组合。",
+    "evidence_urls": [
+      "https://huggingface.co/blog/qwen4-harness-adapters",
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "https://huggingface.co/blog/diffusersjs"
+    ]
   }
 ]
