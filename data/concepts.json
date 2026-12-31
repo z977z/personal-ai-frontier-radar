@@ -1523,5 +1523,17 @@
       "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "https://huggingface.co/blog/diffusersjs"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "name_zh": "部署时奖励发现",
+    "name_en": "Deployment-Time Reward Discovery",
+    "score": 7,
+    "maturity": "Emerging",
+    "explanation": "指智能体在部署阶段面对目标不明确、缺少任务专用评估器的开放任务时，从少量环境交互中推断可用的奖励函数或评分标准，并用其指导候选排序或策略优化。Meta-Rubrics 以自然语言评分标准作为奖励表示，联合优化生成器与 LLM 评判器。",
+    "why_now": "开放环境中的 LLM 智能体增多，但数学、编码等可验证领域的奖励信号难以直接迁移；部署时自主构建评估标准成为任务适配的关键缺口。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.49083v1"
+    ]
   }
 ]

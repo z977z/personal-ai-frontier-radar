@@ -1,0 +1,131 @@
+[
+  {
+    "id": "466d66e01356d639",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "type": "official"
+      }
+    ],
+    "pre_score": 6.1,
+    "ai_score": 7,
+    "facts": "Hugging Face 官方博客发布 Qwen4 harness adapters，标题称其为“单一 LoRA 适配器”，用于在各推理层级实现高效 agentic coding。",
+    "analysis": "若标题所述成立，单一 LoRA 覆盖多推理层级可降低多适配器维护与切换成本，对编码智能体的部署效率有直接价值；但输入未提供基准、模型规模或推理层级定义，效果需以原文数据为准。",
+    "technical_value": "LoRA 参数高效微调与 agentic coding 场景结合，可能通过统一适配器减少按推理强度分发的复杂度。",
+    "impact": "面向编码智能体的低成本定制与统一部署，可能影响开源模型在 agent 工作流中的采用方式。",
+    "keywords": [
+      "Qwen4",
+      "LoRA",
+      "agentic coding",
+      "适配器",
+      "参数高效微调"
+    ]
+  },
+  {
+    "id": "be6a44849742c675",
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "published_at": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 7,
+    "facts": "Google DeepMind 博客发布对内置安全监督智能体的早期评估，主题是为 AI 智能体引入实时安全监督。",
+    "analysis": "实时监督智能体把安全控制从静态过滤前移到执行过程，适合高风险工具调用场景；但“早期评估”意味着成熟度有限，具体拦截率与误报率未在输入中给出。",
+    "technical_value": "监督智能体与执行智能体并行运行，涉及运行时策略检查、行为审计与干预机制。",
+    "impact": "可能推动智能体安全从离线评测转向运行时防护，影响企业级智能体部署的合规与风控设计。",
+    "keywords": [
+      "AI agent",
+      "安全监督",
+      "实时防护",
+      "DeepMind",
+      "运行时安全"
+    ]
+  },
+  {
+    "id": "d5579b984c0dbf19",
+    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+    "summary": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
+    "published_at": "2026-12-30T18:41:28Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.49083v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.3,
+    "ai_score": 7,
+    "facts": "arXiv 论文提出 Meta-Rubrics 框架，面向开放环境中目标不明确、缺少任务专用评估器的 LLM 智能体。框架在部署时推断自然语言评分标准，由评分标准生成器与 LLM 评判器联合通过 RL 在分支 rollout 上优化，使诱导分数在留出轨迹上恢复 oracle 奖励排序；部署时可用于候选响应排序或轻量策略优化。论文在 Human-LM 用户模拟与固定微调预算下的未见任务数据整理两个设置中评估，称优于上下文学习、进化搜索与基于评分标准的微调等非 oracle 基线。",
+    "analysis": "该工作针对开放任务的奖励发现问题，把评估标准生成与评判器联合优化，思路具有通用性；但结论依赖论文自述实验设置，跨任务泛化与评判器偏差仍需验证。",
+    "technical_value": "将自然语言评分标准作为可学习奖励表示，结合 RL 与 LLM 评判器，为无验证器的任务适配提供方法。",
+    "impact": "可能推动智能体在开放环境中的自主适配与数据整理，减少对人工评估器的依赖。",
+    "keywords": [
+      "Meta-Rubrics",
+      "奖励发现",
+      "LLM评判器",
+      "强化学习",
+      "任务适配"
+    ]
+  },
+  {
+    "id": "b2a0c3cc90b1ac27",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary": "",
+    "published_at": "Mon, 21 Dec 2026 17:08:49 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 6,
+    "facts": "NVIDIA 在 Hugging Face 发布博客，主题为从提示到动作，在 Isaac Sim 与 Jetson Orin Nano 上对 Microduck 进行智能体控制。",
+    "analysis": "该事件把语言智能体与仿真、边缘硬件串联，体现“提示—规划—动作”的具身控制链路；输入未给出控制精度或延迟数据，实际可用性需看原文。",
+    "technical_value": "涉及 Isaac Sim 仿真环境、Jetson Orin Nano 边缘推理与智能体动作生成，属于具身智能的工程集成。",
+    "impact": "为机器人与边缘设备提供可复现的智能体控制示例，可能加速仿真到实机的验证流程。",
+    "keywords": [
+      "Isaac Sim",
+      "Jetson Orin Nano",
+      "Microduck",
+      "具身智能",
+      "智能体控制"
+    ]
+  },
+  {
+    "id": "820d0f3e61b4996c",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "summary": "",
+    "published_at": "Tue, 15 Dec 2026 09:55:26 +0000",
+    "sources": [
+      {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.4,
+    "ai_score": 6,
+    "facts": "Google DeepMind 博客发布 Gemini Decision 2，称其为前沿决策模型。",
+    "analysis": "决策模型定位区别于通用对话模型，可能面向多步选择与策略优化；输入未提供评测基准或应用场景，能力边界无法确认。",
+    "technical_value": "前沿决策模型可能涉及推理时搜索、工具调用与结果评估，但具体机制未在输入中说明。",
+    "impact": "若能力得到验证，可能影响智能体规划与自动化决策类产品的模型选型。",
+    "keywords": [
+      "Gemini Decision 2",
+      "决策模型",
+      "DeepMind",
+      "智能体规划"
+    ]
+  }
+]
