@@ -1535,5 +1535,17 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.49083v1"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "name_zh": "外部记忆增强的长上下文智能体",
+    "name_en": "External-Memory-Augmented Long-Context Agents",
+    "score": 5.7,
+    "maturity": "Emerging",
+    "explanation": "指将长上下文处理从单纯扩大窗口转向可替换读取器与持久化、版本化外部存储协同的架构，通过事实提取、替换追踪和选择性检索支持长程推理与持续学习。输入中的Sapience论文提供了该方向的实验证据。",
+    "why_now": "长上下文窗口成本高且难以处理事实更新与遗忘问题，Sapience等研究显示外部存储与选择性回放可在较小token预算下提升多跳推理并减少持续学习中的遗忘。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.51130v1"
+    ]
   }
 ]

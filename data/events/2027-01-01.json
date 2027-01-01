@@ -1,0 +1,135 @@
+[
+  {
+    "id": "466d66e01356d639",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "",
+    "published_at": "Fri, 18 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "type": "official"
+      }
+    ],
+    "pre_score": 6.1,
+    "ai_score": 6.1,
+    "facts": "标题称Qwen4 harness adapters提供单一LoRA适配器，用于在不同推理级别下进行高效智能体编码。来源为Hugging Face官方博客，发布日期2026年12月18日。",
+    "analysis": "单一LoRA适配器覆盖多推理级别，可能降低智能体编码场景的部署与切换成本，但输入未提供具体性能数据或适配器细节，需以原文为准。",
+    "technical_value": "若属实，单一适配器统一多推理级别可简化模型服务与资源管理，对智能体编码工作流有工程价值。",
+    "impact": "可能影响开源模型在智能体编码场景的适配器生态与部署实践。",
+    "keywords": [
+      "Qwen4",
+      "LoRA",
+      "智能体编码",
+      "适配器",
+      "推理级别"
+    ]
+  },
+  {
+    "id": "ac44cb9b862e65fc",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six",
+    "published_at": "2026-12-31T18:45:25Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.51130v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 5.7,
+    "facts": "论文提出Sapience混合架构：可替换的transformer读取器与持久化、版本化存储并行。摘要报告：读取器固定时，约700个存储token替代约959K原始窗口，将3跳准确率从34.4%提升至66.7%；在2M到1B token规模上选择保持约82%；存储的替换记录在真实维基百科修订历史上比朴素相关性检索高40.4个百分点；两阶段LoRA回放将遗忘减少47.0个百分点；在RULER 128K的11个检索类任务上选择与全上下文阅读持平，第二个读取器在完整响应上领先3.9分。",
+    "analysis": "该工作将长上下文问题部分转化为外部记忆的提取、版本化与选择问题，强调事实替换记录和回放对持续学习的作用。摘要中的类比明确为可检验预测的类比，非解剖学主张。",
+    "technical_value": "提供可替换读取器与版本化存储的解耦设计，以及事实提取、替换追踪、选择性回放等可复用机制，对长上下文推理与持续学习系统有参考价值。",
+    "impact": "若结果可复现，可能推动长上下文系统从单纯扩大窗口转向外部记忆与选择性检索的混合架构。",
+    "keywords": [
+      "长上下文",
+      "持续学习",
+      "外部记忆",
+      "版本化存储",
+      "LoRA回放",
+      "RULER"
+    ]
+  },
+  {
+    "id": "03e3a76d3653558c",
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
+    "published_at": "2026-12-31T18:42:34Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.51122v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 5.7,
+    "facts": "论文提出LaFreeWM，一种面向动作条件JEPA世界模型的无标签预训练方法。摘要称仅需1%回合的动作标签即可在四个基准上解决75%的规划任务；LeWM基线在全部标注回合下达到64%至66%；在PushT上成功率翻倍以上；当每个回合有独立背景照片时，模型会学习照片而非智能体，加入帧间可见变化作为第二无标签目标后，三个基准的平均成功率恢复到接近无照片水平；模型与LeWM同样紧凑，规划速度至少比DINO-WM快70倍。",
+    "analysis": "该方法通过逆模型生成离散码替代动作标签，并用帧间可见变化缓解背景干扰，针对的是世界模型对动作标注依赖强和视觉捷径问题。",
+    "technical_value": "降低动作标注需求，提供无标签预训练与背景鲁棒性目标，对机器人规划与视频世界模型训练有工程参考价值。",
+    "impact": "可能降低世界模型训练的数据标注成本，并提升在视觉干扰环境下的规划鲁棒性。",
+    "keywords": [
+      "世界模型",
+      "JEPA",
+      "无标签预训练",
+      "动作条件",
+      "规划",
+      "PushT"
+    ]
+  },
+  {
+    "id": "161e2738400c128a",
+    "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+    "summary": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-Ledger, SERG improves compliance over few-shot prompting. SERG also generalizes well to external benchmarks, improving task success on AppWorld Test-Challenge and full-task pass rates on SpreadsheetBench 2. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning.",
+    "published_at": "2026-12-31T18:31:18Z",
+    "sources": [
+      {
+        "name": "arXiv AI",
+        "url": "https://arxiv.org/abs/2612.51092v1",
+        "type": "research"
+      }
+    ],
+    "pre_score": 5.7,
+    "ai_score": 5.7,
+    "facts": "论文提出Scoped Error Repair Graph（SERG），用工作流图和错误修复图两个知识图在不更新模型权重的情况下适配智能体。摘要称在OrgWorld-AdOps和OrgWorld-Ledger两个基准上，SERG在三个LLM骨干上比plain和few-shot基线中较强者高4.2至15.0个百分点；在OrgWorld-Ledger本地规则覆盖标准流程时，SERG在合规性上优于few-shot提示；在AppWorld Test-Challenge和SpreadsheetBench 2上也有提升；随着修正经验积累，SERG在两个OrgWorld基准的留出性能提升。",
+    "analysis": "SERG将组织间共享流程与本地策略例外分离，通过结构化错误修复经验实现无权重更新的持续适配，针对的是跨组织部署中的稳定性与可塑性矛盾。",
+    "technical_value": "双知识图设计、带上下文的修复记录与可复用性判断，为智能体跨环境适配提供可解释、可审计的工程路径。",
+    "impact": "可能影响企业级智能体在合规敏感场景的部署方式，减少对模型微调的依赖。",
+    "keywords": [
+      "智能体适配",
+      "知识图谱",
+      "错误修复",
+      "合规",
+      "持续学习",
+      "OrgWorld"
+    ]
+  },
+  {
+    "id": "4eed8b6764eb7a30",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "summary": "",
+    "published_at": "Wed, 30 Dec 2026 00:00:00 GMT",
+    "sources": [
+      {
+        "name": "Hugging Face",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "type": "official"
+      }
+    ],
+    "pre_score": 5.5,
+    "ai_score": 5.5,
+    "facts": "标题为Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data。来源为Hugging Face官方博客，发布日期2026年12月30日。",
+    "analysis": "主题指向智能体与开放数据资源的发现和连接，可能涉及资源发现协议或工具生态，但输入未提供具体机制与数据。",
+    "technical_value": "若提供标准化资源发现接口，可降低智能体接入开放数据的集成成本，需以原文为准。",
+    "impact": "可能影响智能体访问开放数据的标准化与互操作实践。",
+    "keywords": [
+      "智能体",
+      "资源发现",
+      "开放数据",
+      "Banyan",
+      "互操作"
+    ]
+  }
+]
