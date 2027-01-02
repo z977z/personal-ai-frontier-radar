@@ -1547,5 +1547,17 @@
     "evidence_urls": [
       "https://arxiv.org/abs/2612.51130v1"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "name_zh": "外置版本化记忆与持续学习架构",
+    "name_en": "External Versioned Memory for Continual Learning",
+    "score": 8.2,
+    "maturity": "Emerging",
+    "explanation": "该概念指将模型阅读器与持久化、版本化的事实存储分离，通过选择性检索与回放支持长上下文推理和持续学习。Sapience 的实验显示，约 700 tokens 的存储检索可替代约 959K tokens 原始窗口，并显著提升 3-hop 准确率与抗遗忘能力。",
+    "why_now": "长上下文窗口成本高且持续学习易遗忘，外置版本化记忆提供了可测试的替代路径，近期多项研究在长上下文与持续学习基准上给出量化证据。",
+    "evidence_urls": [
+      "https://arxiv.org/abs/2612.51130v1"
+    ]
   }
 ]
